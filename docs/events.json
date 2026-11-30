@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T01:17:57+01:00",
-  "count": 140,
+  "updated": "2026-11-30T20:14:38+01:00",
+  "count": 146,
   "events": [
     {
       "title": "Fejká",
@@ -78,7 +78,7 @@
       "city": "Kraków",
       "venue": "PLAYHAUS",
       "artists": [
-        "MADI"
+        "Enzio Etchaberri"
       ],
       "genres": [
         "electronic"
@@ -255,24 +255,6 @@
       ]
     },
     {
-      "title": "SANTA SŁODO! Mikołajki",
-      "date": "2026-12-05T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Banan on Sax"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/magda-hoffmann-skorup-banan-on-sax-slodownia-club-10345",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "SANKTUARIUM | MUNUS",
       "date": "2026-12-05T22:00:00+01:00",
       "city": "Kraków",
@@ -286,6 +268,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/sanktuarium-munus-10572",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SANTA SŁODO! Mikołajki",
+      "date": "2026-12-05T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Banan on Sax"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/magda-hoffmann-skorup-banan-on-sax-slodownia-club-10345",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -314,7 +314,7 @@
       "city": "Kraków",
       "venue": "MIĘDZYMIASTOWA",
       "artists": [
-        "IAN"
+        "CRUZZ"
       ],
       "genres": [
         "trance",
@@ -499,7 +499,7 @@
         "techno",
         "house"
       ],
-      "price_min": 65.0,
+      "price_min": 75.0,
       "url": "https://goingapp.pl/wydarzenie/cialo-alarico/wroclaw-grudzien-2026",
       "source": "going",
       "sources": [
@@ -607,6 +607,27 @@
       ]
     },
     {
+      "title": "Girls' Rave | 2 stages | Dom Technika, Poznań",
+      "date": "2026-12-12T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Dom Technika",
+      "artists": [
+        "Dusha"
+      ],
+      "genres": [
+        "psytrance",
+        "techno",
+        "house",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/rita-raga-iraada-esquita-dusha-devi-divine-psyshroom-girl-illegible-dom-technika-10209",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "VOCAL HIGH!",
       "date": "2026-12-12T22:00:00+01:00",
       "city": "Poznań",
@@ -619,27 +640,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/martin-zoom-jacob-a-slodownia-club-10346",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Girls' Rave | 2 stages | Dom Technika, Poznań",
-      "date": "2026-12-12T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Dom Technika",
-      "artists": [
-        "Esquita"
-      ],
-      "genres": [
-        "psytrance",
-        "techno",
-        "house",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/rita-raga-iraada-esquita-dusha-devi-divine-psyshroom-girl-illegible-dom-technika-10209",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -682,24 +682,6 @@
       ]
     },
     {
-      "title": "PARANØIA: MYU:SA [BE] | MUZAN [SKG] 12.12.2026 | Wrocław, Ciało",
-      "date": "2026-12-12T23:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Ciało",
-      "artists": [
-        "STARA"
-      ],
-      "genres": [
-        "techno"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/paranoiacialo12122k26-10178",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Drop w/ Tanukichi, Original Sin, Magnetude",
       "date": "2026-12-12T23:00:00+01:00",
       "city": "Kraków",
@@ -725,7 +707,7 @@
       "city": "Kraków",
       "venue": "MIĘDZYMIASTOWA",
       "artists": [
-        "SINCZ"
+        "WHIZZER"
       ],
       "genres": [
         "electronic"
@@ -771,6 +753,24 @@
       ]
     },
     {
+      "title": "PARANØIA: MYU:SA [BE] | MUZAN [SKG] 12.12.2026 | Wrocław, Ciało",
+      "date": "2026-12-12T23:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Ciało",
+      "artists": [
+        "STARA"
+      ],
+      "genres": [
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/paranoiacialo12122k26-10178",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "KONTRAVOID & SPIKE HELLIS | Poznań",
       "date": "2026-12-13T20:00:00+01:00",
       "city": "Poznań",
@@ -788,6 +788,23 @@
       "sources": [
         "ebilet",
         "going"
+      ]
+    },
+    {
+      "title": "Safri Duo",
+      "date": "2026-12-18T20:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "Progresja",
+      "artists": [],
+      "genres": [
+        "trance",
+        "electro"
+      ],
+      "price_min": 149.0,
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/safri-duo",
+      "source": "ebilet",
+      "sources": [
+        "ebilet"
       ]
     },
     {
@@ -812,7 +829,7 @@
       "city": "Rzeszów",
       "venue": "GRAND CLUB",
       "artists": [
-        "LIO"
+        "J-GRO"
       ],
       "genres": [
         "electronic"
@@ -847,7 +864,7 @@
       "city": "Trójmiasto",
       "venue": "DOKI1",
       "artists": [
-        "Chaotic Spirit"
+        "Konzi DJ"
       ],
       "genres": [
         "hardstyle",
@@ -866,7 +883,7 @@
       "city": "Rybnik",
       "venue": "ART CAFE RYBNIK",
       "artists": [
-        "Rita Raga"
+        "Jeetson"
       ],
       "genres": [
         "house"
@@ -884,7 +901,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "KP_DJ"
+        "Chris Loud"
       ],
       "genres": [
         "techno",
@@ -892,24 +909,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/kolorave-szczecin-hala-odra-10092",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "1 URODZINY SLODOWNIA CLUB",
-      "date": "2026-12-19T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "neevald"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/dj-tonka-neevald-bartes-skorup-peqeno-kulterman-mold-flor-magda-hoffmann-mike-refsky-mihael-mar-tareev-slodownia-club-10348",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -935,12 +934,30 @@
       ]
     },
     {
+      "title": "1 URODZINY SLODOWNIA CLUB",
+      "date": "2026-12-19T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "PEQENO"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/dj-tonka-neevald-bartes-skorup-peqeno-kulterman-mold-flor-magda-hoffmann-mike-refsky-mihael-mar-tareev-slodownia-club-10348",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "MM: PARADISO",
       "date": "2026-12-19T23:00:00+01:00",
       "city": "Kraków",
       "venue": "MIĘDZYMIASTOWA",
       "artists": [
-        "MADI"
+        "LAYDJ"
       ],
       "genres": [
         "electronic"
@@ -1080,7 +1097,7 @@
       "city": "Wrocław",
       "venue": "DoSopotu Cocktails&Food - Wrocław",
       "artists": [
-        "DJ MATYS"
+        "DJ loco"
       ],
       "genres": [
         "electronic"
@@ -1111,41 +1128,6 @@
       ]
     },
     {
-      "title": "Bal Dzikich: Sylwester w H241 Studio",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "H241",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h241-10546",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "Dr Obliterane"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Sylwester w Lux Club Suwałki / Największa impreza w Centrum!",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Suwałki",
@@ -1162,6 +1144,22 @@
       ]
     },
     {
+      "title": "Bal Dzikich: Sylwester w H241 Studio",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "H241",
+      "artists": [],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/h241-10546",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Szczecin",
@@ -1172,6 +1170,25 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/after-ego-10059",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Terminal Event Center - Hala Orion",
+      "artists": [
+        "VRAXX"
+      ],
+      "genres": [
+        "industrial",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1215,6 +1232,24 @@
       ]
     },
     {
+      "title": "SYLWESTER | NEW YEARS EVE 2027",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Sylwester na W/W Rooftop",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Wrocław",
@@ -1225,42 +1260,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "MM: NEW YEAR'S EVE",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Kraków",
-      "venue": "MIĘDZYMIASTOWA",
-      "artists": [
-        "PAXTONE"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER | NEW YEARS EVE 2027",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "pequeño"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1280,6 +1279,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/christian-loffler-klub-b17-10014",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "MM: NEW YEAR'S EVE",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Kraków",
+      "venue": "MIĘDZYMIASTOWA",
+      "artists": [
+        "PAXTONE"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1354,7 +1371,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "h8me"
+        "SYNTHIA"
       ],
       "genres": [
         "electronic"
@@ -1388,7 +1405,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "DJ Tag"
+        "Nico Brix"
       ],
       "genres": [
         "techno",
@@ -1407,7 +1424,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "Schellt"
+        "Wixapol"
       ],
       "genres": [
         "hardcore",
@@ -1453,6 +1470,22 @@
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "RAVEDRON : KICK-OFF 2027 I CIAŁO WROCŁAW I 16.01.2027",
+      "date": "2027-01-16T23:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Ciało",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cialo-10641",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -1577,10 +1610,11 @@
         "house",
         "techno"
       ],
-      "price_min": 119.0,
+      "price_min": 159.0,
       "url": "https://goingapp.pl/wydarzenie/ark-hot-since-82-warszawa/warszawa-luty-2027",
       "source": "going",
       "sources": [
+        "ebilet",
         "going"
       ]
     },
@@ -1645,7 +1679,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "EVIUS"
+        "Aen"
       ],
       "genres": [
         "rave"
@@ -1960,6 +1994,22 @@
       ]
     },
     {
+      "title": "Bonobo - Distance In Static Live Tour",
+      "date": "2027-03-10T20:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "Hala COS Torwar",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/bonobo",
+      "source": "ebilet",
+      "sources": [
+        "ebilet"
+      ]
+    },
+    {
       "title": "twocolors",
       "date": "2027-03-11T18:00:00+01:00",
       "city": "Warszawa",
@@ -2085,6 +2135,22 @@
       ]
     },
     {
+      "title": "ECDYSIS OBLIVION CLUB",
+      "date": "2027-03-20T23:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "Warsaw",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 69.0,
+      "url": "https://goingapp.pl/wydarzenie/ecdysis-oblivion-club/warszawa-marzec-2027",
+      "source": "going",
+      "sources": [
+        "going"
+      ]
+    },
+    {
       "title": "farmar “The Debut Tour\"",
       "date": "2027-03-25T20:00:00+01:00",
       "city": "Kraków",
@@ -2147,7 +2213,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
@@ -2159,6 +2225,38 @@
       "source": "stage24",
       "sources": [
         "stage24"
+      ]
+    },
+    {
+      "title": "The Cinematic Orchestra I Poznań",
+      "date": "2027-04-13T20:00:00+02:00",
+      "city": "Poznań",
+      "venue": "CK Zamek",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 200.0,
+      "url": "https://biletomat.pl/wydarzenia/the-cinematic-orchestra-i-poznan-34446?eventId=361149",
+      "source": "biletomat",
+      "sources": [
+        "biletomat"
+      ]
+    },
+    {
+      "title": "The Cinematic Orchestra I Gdańsk",
+      "date": "2027-04-14T20:00:00+02:00",
+      "city": "Trójmiasto",
+      "venue": "Stary Maneż",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 190.0,
+      "url": "https://biletomat.pl/wydarzenia/the-cinematic-orchestra-i-gdansk-34446?eventId=361153",
+      "source": "biletomat",
+      "sources": [
+        "biletomat"
       ]
     },
     {
