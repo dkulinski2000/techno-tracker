@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T19:28:29+01:00",
-  "count": 163,
+  "updated": "2026-12-09T22:00:34+01:00",
+  "count": 170,
   "events": [
     {
       "title": "BLVM X CHRONIC INSOMNIA | KRAKÓW | Gościnnie: RUMORE + NIADARA",
@@ -16,6 +16,25 @@
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "SMOLNA TRIBE | PHAO SANATO & FRIENDS | FRAU KOCHMANN | AYA SOL",
+      "date": "2026-12-10T19:30:00+01:00",
+      "city": "Warszawa",
+      "venue": "Smolna",
+      "artists": [
+        "Phao Sanato"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/phao-sanato-smolna-10667",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -112,24 +131,6 @@
       ]
     },
     {
-      "title": "RAVE GIRLS POLAND PRES. MILKY RAVE: SANTA EDITION | 11.12 TFR",
-      "date": "2026-12-11T23:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "TRANSFORMATOR",
-      "artists": [],
-      "genres": [
-        "hardstyle",
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/transformator-10400",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "RYSY | Hype Park Kraków 11.12.2026",
       "date": "2026-12-11T23:00:00+01:00",
       "city": "Kraków",
@@ -142,6 +143,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/rysy-hype-park-10263",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "RAVE GIRLS POLAND PRES. MILKY RAVE: SANTA EDITION | 11.12 TFR",
+      "date": "2026-12-11T23:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "TRANSFORMATOR",
+      "artists": [],
+      "genres": [
+        "hardstyle",
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/transformator-10400",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -237,25 +256,6 @@
       ]
     },
     {
-      "title": "Anja Schneider | Tytonie Lublin",
-      "date": "2026-12-12T21:00:00+01:00",
-      "city": "Lublin",
-      "venue": "LZT Lubelskie Zakłady Tytoniowe",
-      "artists": [
-        "Anja Schneider"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/anja-schneider-lzt-lubelskie-zaklady-tytoniowe-10454",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Anja Schneider",
       "date": "2026-12-12T21:00:00+01:00",
       "city": "Lublin",
@@ -290,31 +290,20 @@
       ]
     },
     {
-      "title": "Ecdysis: 2033",
+      "title": "VOCAL HIGH!",
       "date": "2026-12-12T22:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "OCZKI",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
       "artists": [
-        "Amnesia Scanner",
-        "Donija",
-        "Evius",
-        "Hercules & Love Affair",
-        "Kacha",
-        "Kitty Sarcasm",
-        "Safety Trance",
-        "Simo Cell",
-        "TAICHU",
-        "Veronicami"
+        "Martin Zoom"
       ],
       "genres": [
-        "techno",
         "house"
       ],
-      "price_min": 109.0,
-      "url": "https://goingapp.pl/wydarzenie/ecdysis-2033/warszawa-grudzien-2026",
-      "source": "going",
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/martin-zoom-jacob-a-slodownia-club-10346",
+      "source": "stage24",
       "sources": [
-        "going",
         "stage24"
       ]
     },
@@ -334,24 +323,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/rita-raga-iraada-esquita-dusha-devi-divine-psyshroom-girl-illegible-dom-technika-10209",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "VOCAL HIGH!",
-      "date": "2026-12-12T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Martin Zoom"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/martin-zoom-jacob-a-slodownia-club-10346",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -394,19 +365,31 @@
       ]
     },
     {
-      "title": "ART GROOVE",
+      "title": "Ecdysis: 2033",
       "date": "2026-12-12T23:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "TRANSFORMATOR",
-      "artists": [],
-      "genres": [
-        "schranz",
-        "techno"
+      "city": "Warszawa",
+      "venue": "OCZKI",
+      "artists": [
+        "Amnesia Scanner",
+        "Donija",
+        "Evius",
+        "Hercules & Love Affair",
+        "Kacha",
+        "Kitty Sarcasm",
+        "Safety Trance",
+        "Simo Cell",
+        "TAICHU",
+        "Veronicami"
       ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/transformator-10496",
-      "source": "stage24",
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": 109.0,
+      "url": "https://goingapp.pl/wydarzenie/ecdysis-2033/warszawa-grudzien-2026",
+      "source": "going",
       "sources": [
+        "going",
         "stage24"
       ]
     },
@@ -416,7 +399,7 @@
       "city": "Kraków",
       "venue": "MIĘDZYMIASTOWA",
       "artists": [
-        "SINCZ"
+        "WHIZZER"
       ],
       "genres": [
         "electronic"
@@ -434,13 +417,46 @@
       "city": "Wrocław",
       "venue": "Ciało",
       "artists": [
-        "ALEXSARNA"
+        "h8me"
       ],
       "genres": [
         "techno"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/paranoiacialo12122k26-10178",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SCHISSMA: GDAŃSK (CRACKHOUSE) – 12.12.2026",
+      "date": "2026-12-12T23:00:00+01:00",
+      "city": "Trójmiasto",
+      "venue": "Crackhouse",
+      "artists": [],
+      "genres": [
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/crackhouse1212-10340",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "ART GROOVE",
+      "date": "2026-12-12T23:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "TRANSFORMATOR",
+      "artists": [],
+      "genres": [
+        "schranz",
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/transformator-10496",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -461,22 +477,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/drop-hype-park-9829",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SCHISSMA: GDAŃSK (CRACKHOUSE) – 12.12.2026",
-      "date": "2026-12-12T23:00:00+01:00",
-      "city": "Trójmiasto",
-      "venue": "Crackhouse",
-      "artists": [],
-      "genres": [
-        "techno"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/crackhouse1212-10340",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -541,32 +541,13 @@
       "city": "Rzeszów",
       "venue": "GRAND CLUB",
       "artists": [
-        "DAVE METZO"
+        "BASIA HETMAŃSKA"
       ],
       "genres": [
         "electronic"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/grand-club-10408",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "NORTHCORE pres. A NIGHT WITH NIGHTCRAFT",
-      "date": "2026-12-19T20:00:00+01:00",
-      "city": "Trójmiasto",
-      "venue": "DOKI1",
-      "artists": [
-        "Chaotic Spirit"
-      ],
-      "genres": [
-        "hardstyle",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nightcraftnorthcore-8574",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -591,18 +572,19 @@
       ]
     },
     {
-      "title": "1 URODZINY SLODOWNIA CLUB",
-      "date": "2026-12-19T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
+      "title": "NORTHCORE pres. A NIGHT WITH NIGHTCRAFT",
+      "date": "2026-12-19T20:00:00+01:00",
+      "city": "Trójmiasto",
+      "venue": "DOKI1",
       "artists": [
-        "Mold"
+        "Rage Construct"
       ],
       "genres": [
-        "house"
+        "hardstyle",
+        "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/dj-tonka-neevald-bartes-skorup-peqeno-kulterman-mold-flor-magda-hoffmann-mike-refsky-mihael-mar-tareev-slodownia-club-10348",
+      "url": "https://stage24.pl/wydarzenia/nightcraftnorthcore-8574",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -614,7 +596,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "MP_DJ"
+        "JZNH"
       ],
       "genres": [
         "techno",
@@ -628,19 +610,18 @@
       ]
     },
     {
-      "title": "P23 x ASID I LINDS I",
+      "title": "1 URODZINY SLODOWNIA CLUB",
       "date": "2026-12-19T22:00:00+01:00",
-      "city": "Katowice",
-      "venue": "P23 Katowice",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
       "artists": [
-        "PETZA"
+        "PEQENO"
       ],
       "genres": [
-        "acid",
-        "trance"
+        "house"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/linds-petza-ana-nettle-water-please-gatto-p23-katowice-10681",
+      "url": "https://stage24.pl/wydarzenia/dj-tonka-neevald-bartes-skorup-peqeno-kulterman-mold-flor-magda-hoffmann-mike-refsky-mihael-mar-tareev-slodownia-club-10348",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -666,6 +647,25 @@
       ]
     },
     {
+      "title": "P23 x ASID I LINDS I",
+      "date": "2026-12-19T22:00:00+01:00",
+      "city": "Katowice",
+      "venue": "P23 Katowice",
+      "artists": [
+        "ANA NETTLE"
+      ],
+      "genres": [
+        "acid",
+        "trance"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/linds-petza-ana-nettle-water-please-gatto-p23-katowice-10681",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "SCHILLER – EXCLUSIVE LIVE SET",
       "date": "2026-12-19T22:00:00+01:00",
       "city": "Warszawa",
@@ -685,6 +685,24 @@
       ]
     },
     {
+      "title": "MM: PARADISO",
+      "date": "2026-12-19T23:00:00+01:00",
+      "city": "Kraków",
+      "venue": "MIĘDZYMIASTOWA",
+      "artists": [
+        "LAYDJ"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/laydj-madi-miedzymiastowa-10633",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "NOC x ELECTRIC ALPS",
       "date": "2026-12-19T23:00:00+01:00",
       "city": "Warszawa",
@@ -696,24 +714,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/oczki-10566",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "MM: PARADISO",
-      "date": "2026-12-19T23:00:00+01:00",
-      "city": "Kraków",
-      "venue": "MIĘDZYMIASTOWA",
-      "artists": [
-        "MADI"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/laydj-madi-miedzymiastowa-10633",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -738,24 +738,6 @@
       ]
     },
     {
-      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
-      "date": "2026-12-25T22:00:00+01:00",
-      "city": "Białystok",
-      "venue": "Balance Klub",
-      "artists": [
-        "deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "WROCŁAW CHRISTMAS PARTY",
       "date": "2026-12-25T22:00:00+01:00",
       "city": "Wrocław",
@@ -766,6 +748,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/afrogousepl-10721",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
+      "date": "2026-12-25T22:00:00+01:00",
+      "city": "Białystok",
+      "venue": "Balance Klub",
+      "artists": [
+        "Za deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -832,7 +832,7 @@
       "city": "Poznań",
       "venue": "Klub 58",
       "artists": [
-        "WILL.ART"
+        "Michał Łęcki"
       ],
       "genres": [
         "house"
@@ -857,6 +857,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/kulterman-slodownia-club-10687",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Face2Face: DomTechnika EDITION",
+      "date": "2026-12-26T23:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Dom Technika",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -912,6 +928,26 @@
       ]
     },
     {
+      "title": "SANKTUARIUM | FABULA",
+      "date": "2026-12-31T20:00:00+01:00",
+      "city": "Kraków",
+      "venue": "Claudius Hair Treser",
+      "artists": [
+        "CLAUDIO CARDINALE"
+      ],
+      "genres": [
+        "trance",
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
       "date": "2026-12-31T20:00:00+01:00",
       "city": "Wrocław",
@@ -940,11 +976,43 @@
         "techno",
         "house"
       ],
-      "price_min": 89.0,
+      "price_min": 99.0,
       "url": "https://goingapp.pl/wydarzenie/sylwester-elektrykow-planetarium/gdansk-grudzien-2026",
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "Sylwester w Lux Club Suwałki / Największa impreza w Centrum!",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Suwałki",
+      "venue": "Lux Night Club",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/sylwesterwluxie-10055",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "After Ego",
+      "artists": [],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/after-ego-10059",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -953,7 +1021,7 @@
       "city": "Wrocław",
       "venue": "Terminal Event Center - Hala Orion",
       "artists": [
-        "VRAXX"
+        "NICOLAS JULIAN"
       ],
       "genres": [
         "industrial",
@@ -977,38 +1045,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/h241-10546",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "After Ego",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/after-ego-10059",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester w Lux Club Suwałki / Największa impreza w Centrum!",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Suwałki",
-      "venue": "Lux Night Club",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/sylwesterwluxie-10055",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1209,7 +1245,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "ALEXSARNA"
+        "SCAM"
       ],
       "genres": [
         "electronic"
@@ -1261,7 +1297,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "DJ Tag"
+        "DJ Lopez"
       ],
       "genres": [
         "techno",
@@ -1280,7 +1316,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "Schellt"
+        "JÓZEF KEUNER"
       ],
       "genres": [
         "hardcore",
@@ -1367,22 +1403,6 @@
       ]
     },
     {
-      "title": "HELLGATE XII: PRES. LENZ",
-      "date": "2027-01-23T23:00:00+01:00",
-      "city": "Katowice",
-      "venue": "CEL",
-      "artists": [],
-      "genres": [
-        "hardcore"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/cel-10445",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "STAN CHRIST | NOCLIP x CIAŁO | 23.01",
       "date": "2027-01-23T23:00:00+01:00",
       "city": "Wrocław",
@@ -1399,6 +1419,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/stan-christ-cialo-9927",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "HELLGATE XII: PRES. LENZ",
+      "date": "2027-01-23T23:00:00+01:00",
+      "city": "Katowice",
+      "venue": "CEL",
+      "artists": [],
+      "genres": [
+        "hardcore"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cel-10445",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1474,6 +1510,26 @@
       "sources": [
         "ebilet",
         "going"
+      ]
+    },
+    {
+      "title": "PROGRESSIVE NIGHT with ANGELO MIKE",
+      "date": "2027-01-30T22:00:00+01:00",
+      "city": "Koszalin",
+      "venue": "Plastelina",
+      "artists": [
+        "4est"
+      ],
+      "genres": [
+        "trance",
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/angelo-mike-tom45-moysiej-4est-plastelina-10730",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -1610,7 +1666,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "EVIUS"
+        "Aen"
       ],
       "genres": [
         "rave"
@@ -1791,23 +1847,6 @@
       ]
     },
     {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
-      "genres": [
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "MOMENTUUM PRES. DKFSK [BG]",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Kraków",
@@ -1820,6 +1859,23 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1960,6 +2016,24 @@
       ]
     },
     {
+      "title": "DZIEŃ KOBIET Z DJ KRISEM - 6 MARCA W KLUBIE ŻAR!",
+      "date": "2027-03-06T21:00:00+01:00",
+      "city": "Włocławek",
+      "venue": "KLUB ŻAR",
+      "artists": [
+        "DJ Kris"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/dj-kris-klub-zar-10745",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Bonobo - Distance In Static Live Tour",
       "date": "2027-03-10T20:00:00+01:00",
       "city": "Warszawa",
@@ -2059,6 +2133,38 @@
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "Bass Planet 2027",
+      "date": "2027-03-13T18:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Enea Arena",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 277.9,
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/bass-planet",
+      "source": "ebilet",
+      "sources": [
+        "ebilet"
+      ]
+    },
+    {
+      "title": "Łąki Łan - Klub Tour 2027 | SZCZECIN",
+      "date": "2027-03-13T20:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Dom Kultury Słowianin",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 126.0,
+      "url": "https://biletomat.pl/wydarzenia/laki-lan-klub-tour-2027-szczecin-35015?eventId=365554",
+      "source": "biletomat",
+      "sources": [
+        "biletomat"
       ]
     },
     {
@@ -2525,6 +2631,31 @@
       ],
       "price_min": 140.0,
       "url": "https://goingapp.pl/wydarzenie/lunatic-soul-nothing-ever-stays-quiet-tour-2027/gdansk-maj-2027",
+      "source": "going",
+      "sources": [
+        "going"
+      ]
+    },
+    {
+      "title": "Euforia Dźwięku",
+      "date": "2027-05-08T20:00:00+02:00",
+      "city": "Wrocław",
+      "venue": "A2 - Centrum Koncertowe",
+      "artists": [
+        "Da Hool",
+        "Matt Bukovski",
+        "Matys",
+        "Richard Durand",
+        "Sander van Doorn",
+        "Skytech"
+      ],
+      "genres": [
+        "trance",
+        "house",
+        "techno"
+      ],
+      "price_min": 139.0,
+      "url": "https://goingapp.pl/wydarzenie/ed-t-euforia-dzwieku/wroclaw-maj-2027",
       "source": "going",
       "sources": [
         "going"
