@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T03:20:49+01:00",
-  "count": 161,
+  "updated": "2026-12-16T18:15:53+01:00",
+  "count": 164,
   "events": [
     {
       "title": "Safri Duo",
@@ -75,7 +75,7 @@
       "city": "Trójmiasto",
       "venue": "DOKI1",
       "artists": [
-        "Konzi DJ"
+        "Chaotic Spirit"
       ],
       "genres": [
         "hardstyle",
@@ -107,12 +107,31 @@
       ]
     },
     {
+      "title": "🎉KOLORAVE 4 - TSUNAMI KONFETTI - SZCZECIN @Hala Odra",
+      "date": "2026-12-19T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "HALA ODRA",
+      "artists": [
+        "RaV"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/kolorave-szczecin-hala-odra-10092",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "P23 x ASID I LINDS I",
       "date": "2026-12-19T22:00:00+01:00",
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "WATER PLEASE"
+        "ANA NETTLE"
       ],
       "genres": [
         "acid",
@@ -131,32 +150,13 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "neevald"
+        "Flor"
       ],
       "genres": [
         "house"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dj-tonka-neevald-bartes-skorup-peqeno-kulterman-mold-flor-magda-hoffmann-mike-refsky-mihael-mar-tareev-slodownia-club-10348",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "🎉KOLORAVE 4 - TSUNAMI KONFETTI - SZCZECIN @Hala Odra",
-      "date": "2026-12-19T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "HALA ODRA",
-      "artists": [
-        "RaV"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/kolorave-szczecin-hala-odra-10092",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -206,7 +206,7 @@
       "city": "Kraków",
       "venue": "MIĘDZYMIASTOWA",
       "artists": [
-        "MADI"
+        "LAYDJ"
       ],
       "genres": [
         "electronic"
@@ -273,28 +273,12 @@
       ]
     },
     {
-      "title": "WROCŁAW CHRISTMAS PARTY",
-      "date": "2026-12-25T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "AFTER ONE NIGHT CLUB",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/afrogousepl-10721",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
       "date": "2026-12-25T22:00:00+01:00",
       "city": "Białystok",
       "venue": "Balance Klub",
       "artists": [
-        "Coldravioli Cyryl Dtekk Eskigyal Gaba Daniluk Hes I can’t swim Mateusz Puzanowski Ola Teks Sashka"
+        "deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
       ],
       "genres": [
         "electronic"
@@ -307,18 +291,16 @@
       ]
     },
     {
-      "title": "WRK | HI RAVE | SANTA EDITION",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Skarżysko-Kamienna",
-      "venue": "Klub Semafor",
-      "artists": [
-        "WRK"
-      ],
+      "title": "WROCŁAW CHRISTMAS PARTY",
+      "date": "2026-12-25T22:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "AFTER ONE NIGHT CLUB",
+      "artists": [],
       "genres": [
-        "rave"
+        "electronic"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
+      "url": "https://stage24.pl/wydarzenia/afrogousepl-10721",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -337,6 +319,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "WRK | HI RAVE | SANTA EDITION",
+      "date": "2026-12-26T21:00:00+01:00",
+      "city": "Skarżysko-Kamienna",
+      "venue": "Klub Semafor",
+      "artists": [
+        "WRK"
+      ],
+      "genres": [
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -367,7 +367,7 @@
       "city": "Poznań",
       "venue": "Klub 58",
       "artists": [
-        "WILL.ART"
+        "Bart Sucharski"
       ],
       "genres": [
         "house"
@@ -537,6 +537,41 @@
       ]
     },
     {
+      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Terminal Event Center - Hala Orion",
+      "artists": [
+        "Charlie Sparks"
+      ],
+      "genres": [
+        "industrial",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "After Ego",
+      "artists": [],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/after-ego-10059",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Bal Dzikich: Sylwester w H241 Studio",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Wrocław",
@@ -563,41 +598,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/sylwesterwluxie-10055",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "NICOLAS JULIAN"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "After Ego",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/after-ego-10059",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -641,22 +641,6 @@
       ]
     },
     {
-      "title": "Sylwester na W/W Rooftop",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "WDECH WYDECH ROOFTOP",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "MM: NEW YEAR'S EVE",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Kraków",
@@ -675,18 +659,16 @@
       ]
     },
     {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "title": "Sylwester na W/W Rooftop",
       "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "neevald"
-      ],
+      "city": "Wrocław",
+      "venue": "WDECH WYDECH ROOFTOP",
+      "artists": [],
       "genres": [
-        "house"
+        "electronic"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
+      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -706,6 +688,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/christian-loffler-klub-b17-10014",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "pequeño"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -755,7 +755,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "JÓZEF KEUNER"
+        "KASSANDRA"
       ],
       "genres": [
         "electronic"
@@ -780,6 +780,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/powidok-alternatywny-dom-kultury-komitywa-10624",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "RESUME Muzyczne podsumowanie roku NeeVald & Bartes",
+      "date": "2027-01-09T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/resume-muzyczne-podsumowanie-roku-neevald-bartes-10847",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -826,7 +844,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "VRAXX"
+        "MIKOUAJ REJW"
       ],
       "genres": [
         "hardcore",
@@ -875,6 +893,43 @@
       ]
     },
     {
+      "title": "HARDTECHNO REVOLUTION x HALA ODRA || LAST DANCE",
+      "date": "2027-01-16T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "HALA ODRA",
+      "artists": [
+        "Papis"
+      ],
+      "genres": [
+        "hard-techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/hardtechnorevolutionlastdance-10854",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "TO MY BEAT Peqeno & DJ W",
+      "date": "2027-01-16T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "DJ W"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/to-my-beat-peqeno-dj-w-10852",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "TECHNO PARTY ale to 2000 💿",
       "date": "2027-01-16T22:00:00+01:00",
       "city": "Kraków",
@@ -913,22 +968,6 @@
       ]
     },
     {
-      "title": "HELLGATE XII: PRES. LENZ",
-      "date": "2027-01-23T23:00:00+01:00",
-      "city": "Katowice",
-      "venue": "CEL",
-      "artists": [],
-      "genres": [
-        "hardcore"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/cel-10445",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "STAN CHRIST | NOCLIP x CIAŁO | 23.01",
       "date": "2027-01-23T23:00:00+01:00",
       "city": "Wrocław",
@@ -945,6 +984,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/stan-christ-cialo-9927",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "HELLGATE XII: PRES. LENZ",
+      "date": "2027-01-23T23:00:00+01:00",
+      "city": "Katowice",
+      "venue": "CEL",
+      "artists": [],
+      "genres": [
+        "hardcore"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cel-10445",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1023,6 +1078,24 @@
       ]
     },
     {
+      "title": "KALWI i REMI",
+      "date": "2027-01-30T22:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Beyond Music Club",
+      "artists": [
+        "Kalwi & Remi"
+      ],
+      "genres": [
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/kalwi-and-remi-beyond-music-club-10797",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "PROGRESSIVE NIGHT with ANGELO MIKE",
       "date": "2027-01-30T22:00:00+01:00",
       "city": "Koszalin",
@@ -1043,24 +1116,6 @@
       ]
     },
     {
-      "title": "KALWI i REMI",
-      "date": "2027-01-30T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Beyond Music Club",
-      "artists": [
-        "Kalwi & Remi"
-      ],
-      "genres": [
-        "techno"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/kalwi-and-remi-beyond-music-club-10797",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Ciało: Oliver Huntemann",
       "date": "2027-01-30T23:00:00+01:00",
       "city": "Wrocław",
@@ -1071,7 +1126,7 @@
       "genres": [
         "techno"
       ],
-      "price_min": 55.0,
+      "price_min": 65.0,
       "url": "https://goingapp.pl/wydarzenie/cialo-oliver-huntemann/wroclaw-styczen-2027",
       "source": "going",
       "sources": [
@@ -1215,7 +1270,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Gristhasia"
+        "Crejta"
       ],
       "genres": [
         "hard-techno",
@@ -1256,7 +1311,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "SYNTHIA"
+        "ALEXSARNA"
       ],
       "genres": [
         "techno"
@@ -1274,7 +1329,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "PEGASSI"
+        "EVIUS"
       ],
       "genres": [
         "rave"
@@ -2342,7 +2397,7 @@
       "city": "Trójmiasto",
       "venue": "Klub B90",
       "artists": [
-        "Hatti Vatti"
+        "TVB & Guest Julka"
       ],
       "genres": [
         "electronic"
