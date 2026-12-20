@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T13:18:25+01:00",
-  "count": 156,
+  "updated": "2026-12-20T22:37:53+01:00",
+  "count": 155,
   "events": [
     {
       "title": "Pasterka z Gooralem",
@@ -8,7 +8,7 @@
       "city": "Bielsko-Biała",
       "venue": "Nova Patria",
       "artists": [
-        "Gooral"
+        "Psysitec"
       ],
       "genres": [
         "techno",
@@ -45,7 +45,7 @@
       "city": "Białystok",
       "venue": "Balance Klub",
       "artists": [
-        "Za deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
+        "Coldravioli Cyryl Dtekk Eskigyal Gaba Daniluk Hes I can’t swim Mateusz Puzanowski Ola Teks Sashka"
       ],
       "genres": [
         "electronic"
@@ -78,16 +78,18 @@
       ]
     },
     {
-      "title": "WROCŁAW CHRISTMAS PARTY",
-      "date": "2026-12-25T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "AFTER ONE NIGHT CLUB",
-      "artists": [],
+      "title": "WRK | HI RAVE | SANTA EDITION",
+      "date": "2026-12-26T21:00:00+01:00",
+      "city": "Skarżysko-Kamienna",
+      "venue": "Klub Semafor",
+      "artists": [
+        "WRK"
+      ],
       "genres": [
-        "electronic"
+        "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/afrogousepl-10721",
+      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -106,24 +108,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "WRK | HI RAVE | SANTA EDITION",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Skarżysko-Kamienna",
-      "venue": "Klub Semafor",
-      "artists": [
-        "WRK"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -149,24 +133,6 @@
       ]
     },
     {
-      "title": "BEFORE'27",
-      "date": "2026-12-26T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Kulterman"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/kulterman-slodownia-club-10687",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "SQ “O CHOINKA!” | 26.12 | Klub 58",
       "date": "2026-12-26T22:00:00+01:00",
       "city": "Poznań",
@@ -185,16 +151,18 @@
       ]
     },
     {
-      "title": "Face2Face: DomTechnika EDITION",
-      "date": "2026-12-26T23:00:00+01:00",
+      "title": "BEFORE'27",
+      "date": "2026-12-26T22:00:00+01:00",
       "city": "Poznań",
-      "venue": "Dom Technika",
-      "artists": [],
+      "venue": "Słodownia Club",
+      "artists": [
+        "Kulterman"
+      ],
       "genres": [
         "electronic"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
+      "url": "https://stage24.pl/wydarzenia/kulterman-slodownia-club-10687",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -213,6 +181,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/leeway-miedzymiastowa-10801",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Face2Face: DomTechnika EDITION",
+      "date": "2026-12-26T23:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Dom Technika",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -273,7 +257,7 @@
       "city": "Kraków",
       "venue": "Claudius Hair Treser",
       "artists": [
-        "SA:FIR"
+        "CLAUDIO CARDINALE"
       ],
       "genres": [
         "trance",
@@ -324,12 +308,28 @@
       ]
     },
     {
+      "title": "Bal Dzikich: Sylwester w H241 Studio",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "H241",
+      "artists": [],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/h241-10546",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Wrocław",
       "venue": "Terminal Event Center - Hala Orion",
       "artists": [
-        "NICOLAS JULIAN"
+        "Schellt"
       ],
       "genres": [
         "industrial",
@@ -353,22 +353,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/after-ego-10059",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Bal Dzikich: Sylwester w H241 Studio",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "H241",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h241-10546",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -447,6 +431,24 @@
       ]
     },
     {
+      "title": "MM: NEW YEAR'S EVE",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Kraków",
+      "venue": "MIĘDZYMIASTOWA",
+      "artists": [
+        "PAXTONE"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "SYLWESTER | NEW YEARS EVE 2026",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Poznań",
@@ -475,24 +477,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "MM: NEW YEAR'S EVE",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Kraków",
-      "venue": "MIĘDZYMIASTOWA",
-      "artists": [
-        "PAXTONE"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -569,7 +553,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "SCAM"
+        "KASSANDRA"
       ],
       "genres": [
         "electronic"
@@ -639,7 +623,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Wix Colina"
+        "DJ Lopez"
       ],
       "genres": [
         "techno",
@@ -674,7 +658,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "BOBAIO"
+        "JÓZEF KEUNER"
       ],
       "genres": [
         "hardcore",
@@ -728,13 +712,32 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "EZVMI"
+        "JAROD"
       ],
       "genres": [
         "hard-techno"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/hardtechnorevolutionlastdance-10854",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "TO MY BEAT Peqeno & DJ W",
+      "date": "2027-01-16T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "PEQENO"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/to-my-beat-peqeno-dj-w-10852",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -757,25 +760,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/techno2000-hype-park-10674",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "TO MY BEAT Peqeno & DJ W",
-      "date": "2027-01-16T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "PEQENO"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/to-my-beat-peqeno-dj-w-10852",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -950,7 +934,7 @@
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "Moysiej"
+        "4est"
       ],
       "genres": [
         "trance",
@@ -1119,7 +1103,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Crejta"
+        "El Ritmo Fatal"
       ],
       "genres": [
         "hard-techno",
@@ -1178,7 +1162,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "SYNTHIA"
+        "ags"
       ],
       "genres": [
         "techno"
@@ -1366,7 +1350,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Turbo"
+        "neevald"
       ],
       "genres": [
         "trance",
@@ -1450,23 +1434,6 @@
       ]
     },
     {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
-      "genres": [
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "MOMENTUUM PRES. DKFSK [BG]",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Kraków",
@@ -1479,6 +1446,23 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1950,7 +1934,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Deyvv"
+        "Szelest"
       ],
       "genres": [
         "techno",
@@ -2188,7 +2172,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
