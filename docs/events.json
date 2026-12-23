@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T00:07:57+01:00",
-  "count": 164,
+  "updated": "2026-12-23T14:50:30+01:00",
+  "count": 165,
   "events": [
     {
       "title": "Pasterka z Gooralem",
@@ -8,7 +8,7 @@
       "city": "Bielsko-Biała",
       "venue": "Nova Patria",
       "artists": [
-        "Lunea"
+        "Gooral"
       ],
       "genres": [
         "techno",
@@ -45,7 +45,7 @@
       "city": "Białystok",
       "venue": "Balance Klub",
       "artists": [
-        "Za deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
+        "Coldravioli Cyryl Dtekk Eskigyal Gaba Daniluk Hes I can’t swim Mateusz Puzanowski Ola Teks Sashka"
       ],
       "genres": [
         "electronic"
@@ -78,24 +78,6 @@
       ]
     },
     {
-      "title": "Koncert Huncho 730 + AfterParty - 26 Grudnia - Drugi Dzień Świąt",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Kielce",
-      "venue": "UltraViolet Exclusive Club",
-      "artists": [
-        "730 Huncho"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "WRK | HI RAVE | SANTA EDITION",
       "date": "2026-12-26T21:00:00+01:00",
       "city": "Skarżysko-Kamienna",
@@ -108,6 +90,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Koncert Huncho 730 + AfterParty - 26 Grudnia - Drugi Dzień Świąt",
+      "date": "2026-12-26T21:00:00+01:00",
+      "city": "Kielce",
+      "venue": "UltraViolet Exclusive Club",
+      "artists": [
+        "730 Huncho"
+      ],
+      "genres": [
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -138,7 +138,7 @@
       "city": "Poznań",
       "venue": "Klub 58",
       "artists": [
-        "Michał Łęcki"
+        "WILL.ART"
       ],
       "genres": [
         "house"
@@ -257,7 +257,7 @@
       "city": "Kraków",
       "venue": "Claudius Hair Treser",
       "artists": [
-        "CLAUDIO CARDINALE"
+        "OLLIN"
       ],
       "genres": [
         "trance",
@@ -277,7 +277,7 @@
       "city": "Wrocław",
       "venue": "DoSopotu Cocktails&Food - Wrocław",
       "artists": [
-        "DJ MATYS"
+        "DJ loco"
       ],
       "genres": [
         "electronic"
@@ -412,42 +412,6 @@
       ]
     },
     {
-      "title": "MM: NEW YEAR'S EVE",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Kraków",
-      "venue": "MIĘDZYMIASTOWA",
-      "artists": [
-        "PAXTONE"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "neevald"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Christian Löffler Live NYE | Poznań | B17",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Poznań",
@@ -467,6 +431,24 @@
       ]
     },
     {
+      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Sylwester na W/W Rooftop",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Wrocław",
@@ -477,6 +459,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "MM: NEW YEAR'S EVE",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Kraków",
+      "venue": "MIĘDZYMIASTOWA",
+      "artists": [
+        "PAXTONE"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -590,7 +590,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "h8me"
+        "WNUK"
       ],
       "genres": [
         "electronic"
@@ -621,6 +621,24 @@
       ]
     },
     {
+      "title": "RESUME Muzyczne podsumowanie roku NeeVald & Bartes",
+      "date": "2027-01-09T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "neevald"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/resume-muzyczne-podsumowanie-roku-neevald-bartes-10847",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "09.01.27 || TECHACADEMIA_11 INVITES: WRK || KOT ART BAR OLSZTYN",
       "date": "2027-01-09T22:00:00+01:00",
       "city": "Olsztyn",
@@ -637,30 +655,12 @@
       ]
     },
     {
-      "title": "RESUME Muzyczne podsumowanie roku NeeVald & Bartes",
-      "date": "2027-01-09T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Bartes"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/resume-muzyczne-podsumowanie-roku-neevald-bartes-10847",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "RAVE IN BRESLAU | 9.01 | Transformator",
       "date": "2027-01-09T23:00:00+01:00",
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Diana d'Rouze"
+        "Wix Colina"
       ],
       "genres": [
         "techno",
@@ -899,7 +899,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "NIEBVOPOLARNE"
+        "DAMNYSS"
       ],
       "genres": [
         "techno"
@@ -975,7 +975,7 @@
       "genres": [
         "techno"
       ],
-      "price_min": 55.0,
+      "price_min": 59.0,
       "url": "https://goingapp.pl/wydarzenie/westbam-4/przytkowice-styczen-2027",
       "source": "going",
       "sources": [
@@ -1176,7 +1176,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "DJ Tego Typu"
+        "Gristhasia"
       ],
       "genres": [
         "hard-techno",
@@ -1212,6 +1212,24 @@
       ]
     },
     {
+      "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
+      "date": "2027-02-13T23:00:00+01:00",
+      "city": "Kraków",
+      "venue": "STK 47 - Warehouse",
+      "artists": [
+        "h8me"
+      ],
+      "genres": [
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "PEGASSI | 13.02",
       "date": "2027-02-13T23:00:00+01:00",
       "city": "Warszawa",
@@ -1224,24 +1242,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
-      "date": "2027-02-13T23:00:00+01:00",
-      "city": "Kraków",
-      "venue": "STK 47 - Warehouse",
-      "artists": [
-        "ags"
-      ],
-      "genres": [
-        "techno"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1423,7 +1423,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Bartes"
+        "Turbo"
       ],
       "genres": [
         "trance",
@@ -1442,7 +1442,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "BOBAIO"
+        "gibalski"
       ],
       "genres": [
         "schranz",
@@ -1530,6 +1530,23 @@
       ]
     },
     {
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "MOMENTUUM PRES. DKFSK [BG]",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Kraków",
@@ -1542,23 +1559,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
-      "genres": [
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -2321,7 +2321,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "Dj Tag Tresor Berlin"
+        "D.a.v.e The Drummer"
       ],
       "genres": [
         "acid",
@@ -2905,6 +2905,22 @@
       ],
       "price_min": 170.9,
       "url": "https://www.ebilet.pl/muzyka/elektro-techno/summer-castle-festival",
+      "source": "ebilet",
+      "sources": [
+        "ebilet"
+      ]
+    },
+    {
+      "title": "Jean-Michel Jarre",
+      "date": "2027-09-22T18:00:00+02:00",
+      "city": "Łódź",
+      "venue": "Atlas Arena",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 330.9,
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/jean-michel-jarre",
       "source": "ebilet",
       "sources": [
         "ebilet"
