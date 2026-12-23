@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T14:50:30+01:00",
-  "count": 165,
+  "updated": "2026-12-23T23:57:30+01:00",
+  "count": 166,
   "events": [
     {
       "title": "Pasterka z Gooralem",
@@ -8,7 +8,7 @@
       "city": "Bielsko-Biała",
       "venue": "Nova Patria",
       "artists": [
-        "Gooral"
+        "Psysitec"
       ],
       "genres": [
         "techno",
@@ -40,24 +40,6 @@
       ]
     },
     {
-      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
-      "date": "2026-12-25T22:00:00+01:00",
-      "city": "Białystok",
-      "venue": "Balance Klub",
-      "artists": [
-        "Coldravioli Cyryl Dtekk Eskigyal Gaba Daniluk Hes I can’t swim Mateusz Puzanowski Ola Teks Sashka"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "HOLY MILL - CHRISMAS EDITION 25.12.2026 - 22:00",
       "date": "2026-12-25T22:00:00+01:00",
       "city": "Częstochowa",
@@ -78,18 +60,18 @@
       ]
     },
     {
-      "title": "WRK | HI RAVE | SANTA EDITION",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Skarżysko-Kamienna",
-      "venue": "Klub Semafor",
+      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
+      "date": "2026-12-25T22:00:00+01:00",
+      "city": "Białystok",
+      "venue": "Balance Klub",
       "artists": [
-        "WRK"
+        "Za deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
       ],
       "genres": [
-        "rave"
+        "electronic"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
+      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -114,6 +96,24 @@
       ]
     },
     {
+      "title": "WRK | HI RAVE | SANTA EDITION",
+      "date": "2026-12-26T21:00:00+01:00",
+      "city": "Skarżysko-Kamienna",
+      "venue": "Klub Semafor",
+      "artists": [
+        "WRK"
+      ],
+      "genres": [
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "KALWI & REMI",
       "date": "2026-12-26T21:00:00+01:00",
       "city": "Przytkowice",
@@ -124,7 +124,7 @@
       "genres": [
         "electronic"
       ],
-      "price_min": 55.0,
+      "price_min": 59.0,
       "url": "https://goingapp.pl/wydarzenie/kalwi-remi-2/przytkowice-grudzien-2026",
       "source": "going",
       "sources": [
@@ -169,6 +169,22 @@
       ]
     },
     {
+      "title": "Face2Face: DomTechnika EDITION",
+      "date": "2026-12-26T23:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Dom Technika",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "MM: AFTER GLOW",
       "date": "2026-12-26T23:00:00+01:00",
       "city": "Kraków",
@@ -181,22 +197,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/leeway-miedzymiastowa-10801",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Face2Face: DomTechnika EDITION",
-      "date": "2026-12-26T23:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Dom Technika",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -252,26 +252,6 @@
       ]
     },
     {
-      "title": "SANKTUARIUM | FABULA",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Kraków",
-      "venue": "Claudius Hair Treser",
-      "artists": [
-        "OLLIN"
-      ],
-      "genres": [
-        "trance",
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
       "date": "2026-12-31T20:00:00+01:00",
       "city": "Wrocław",
@@ -284,6 +264,26 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SANKTUARIUM | FABULA",
+      "date": "2026-12-31T20:00:00+01:00",
+      "city": "Kraków",
+      "venue": "Claudius Hair Treser",
+      "artists": [
+        "SA:FIR"
+      ],
+      "genres": [
+        "trance",
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -590,7 +590,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "WNUK"
+        "JÓZEF KEUNER"
       ],
       "genres": [
         "electronic"
@@ -660,7 +660,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Wix Colina"
+        "Nico Brix"
       ],
       "genres": [
         "techno",
@@ -690,26 +690,6 @@
       ]
     },
     {
-      "title": "WIXAPOL & SCHISSMA: ANGERFIST",
-      "date": "2027-01-15T23:00:00+01:00",
-      "city": "Poznań",
-      "venue": "KLUB TAMA",
-      "artists": [
-        "JÓZEF KEUNER"
-      ],
-      "genres": [
-        "hardcore",
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wixapol-schissma-angerfist-10401",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "HARD NIGHT PRESENT VORTAK",
       "date": "2027-01-15T23:00:00+01:00",
       "city": "Kraków",
@@ -720,6 +700,26 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/stk-47-warehouse-10179",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "WIXAPOL & SCHISSMA: ANGERFIST",
+      "date": "2027-01-15T23:00:00+01:00",
+      "city": "Poznań",
+      "venue": "KLUB TAMA",
+      "artists": [
+        "VRAXX"
+      ],
+      "genres": [
+        "hardcore",
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/wixapol-schissma-angerfist-10401",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -749,7 +749,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "Papis"
+        "GTT"
       ],
       "genres": [
         "hard-techno"
@@ -899,7 +899,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "DAMNYSS"
+        "LET.HER.COOK"
       ],
       "genres": [
         "techno"
@@ -1176,7 +1176,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Gristhasia"
+        "El Ritmo Fatal"
       ],
       "genres": [
         "hard-techno",
@@ -1217,7 +1217,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "h8me"
+        "ALEXSARNA"
       ],
       "genres": [
         "techno"
@@ -1423,7 +1423,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Turbo"
+        "neevald"
       ],
       "genres": [
         "trance",
@@ -1442,7 +1442,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "gibalski"
+        "Alex Matoga"
       ],
       "genres": [
         "schranz",
@@ -2083,7 +2083,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Sadmansdiary"
+        "Tamiriss"
       ],
       "genres": [
         "techno",
@@ -2321,7 +2321,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
@@ -2595,6 +2595,25 @@
       "source": "biletomat",
       "sources": [
         "biletomat"
+      ]
+    },
+    {
+      "title": "MOMENTUUM PRES. BEAU DIDIER (NL) [MOLEKÜL/GRÜV/MR]",
+      "date": "2027-05-14T23:00:00+02:00",
+      "city": "Kraków",
+      "venue": "STK 47 - Warehouse",
+      "artists": [
+        "Beau Didier"
+      ],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/beaudidierstk47-10945",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
