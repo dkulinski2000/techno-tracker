@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:57:30+01:00",
+  "updated": "2026-12-24T14:54:30+01:00",
   "count": 166,
   "events": [
     {
@@ -8,7 +8,7 @@
       "city": "Bielsko-Biała",
       "venue": "Nova Patria",
       "artists": [
-        "Psysitec"
+        "Gooral"
       ],
       "genres": [
         "techno",
@@ -40,6 +40,24 @@
       ]
     },
     {
+      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
+      "date": "2026-12-25T22:00:00+01:00",
+      "city": "Białystok",
+      "venue": "Balance Klub",
+      "artists": [
+        "deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "HOLY MILL - CHRISMAS EDITION 25.12.2026 - 22:00",
       "date": "2026-12-25T22:00:00+01:00",
       "city": "Częstochowa",
@@ -60,18 +78,18 @@
       ]
     },
     {
-      "title": "TRADYCYJNY ŚWIĄTECZNY ZJAZD NA BIAŁÓWNY",
-      "date": "2026-12-25T22:00:00+01:00",
-      "city": "Białystok",
-      "venue": "Balance Klub",
+      "title": "WRK | HI RAVE | SANTA EDITION",
+      "date": "2026-12-26T21:00:00+01:00",
+      "city": "Skarżysko-Kamienna",
+      "venue": "Klub Semafor",
       "artists": [
-        "Za deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
+        "WRK"
       ],
       "genres": [
-        "electronic"
+        "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/tradycyjny-swiateczny-zjazd-na-bialowny-10697",
+      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -90,24 +108,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "WRK | HI RAVE | SANTA EDITION",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Skarżysko-Kamienna",
-      "venue": "Klub Semafor",
-      "artists": [
-        "WRK"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -138,7 +138,7 @@
       "city": "Poznań",
       "venue": "Klub 58",
       "artists": [
-        "WILL.ART"
+        "Bart Sucharski"
       ],
       "genres": [
         "house"
@@ -169,22 +169,6 @@
       ]
     },
     {
-      "title": "Face2Face: DomTechnika EDITION",
-      "date": "2026-12-26T23:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Dom Technika",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "MM: AFTER GLOW",
       "date": "2026-12-26T23:00:00+01:00",
       "city": "Kraków",
@@ -197,6 +181,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/leeway-miedzymiastowa-10801",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Face2Face: DomTechnika EDITION",
+      "date": "2026-12-26T23:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Dom Technika",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/face2face-dom-technika2-10706",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -252,30 +252,12 @@
       ]
     },
     {
-      "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "DoSopotu Cocktails&Food - Wrocław",
-      "artists": [
-        "DJ loco"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "SANKTUARIUM | FABULA",
       "date": "2026-12-31T20:00:00+01:00",
       "city": "Kraków",
       "venue": "Claudius Hair Treser",
       "artists": [
-        "SA:FIR"
+        "OLLIN"
       ],
       "genres": [
         "trance",
@@ -284,6 +266,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
+      "date": "2026-12-31T20:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "DoSopotu Cocktails&Food - Wrocław",
+      "artists": [
+        "DJ MATYS"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -431,24 +431,6 @@
       ]
     },
     {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Bartes"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Sylwester na W/W Rooftop",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Wrocław",
@@ -477,6 +459,24 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -571,7 +571,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "KSENIA"
+        "EDEN GARDEN"
       ],
       "genres": [
         "techno",
@@ -590,7 +590,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "JÓZEF KEUNER"
+        "SYNTHIA"
       ],
       "genres": [
         "electronic"
@@ -621,6 +621,22 @@
       ]
     },
     {
+      "title": "09.01.27 || TECHACADEMIA_11 INVITES: WRK || KOT ART BAR OLSZTYN",
+      "date": "2027-01-09T22:00:00+01:00",
+      "city": "Olsztyn",
+      "venue": "KOT art bar",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/kot-art-bar-techacademia-10638",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "RESUME Muzyczne podsumowanie roku NeeVald & Bartes",
       "date": "2027-01-09T22:00:00+01:00",
       "city": "Poznań",
@@ -639,28 +655,12 @@
       ]
     },
     {
-      "title": "09.01.27 || TECHACADEMIA_11 INVITES: WRK || KOT ART BAR OLSZTYN",
-      "date": "2027-01-09T22:00:00+01:00",
-      "city": "Olsztyn",
-      "venue": "KOT art bar",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/kot-art-bar-techacademia-10638",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "RAVE IN BRESLAU | 9.01 | Transformator",
       "date": "2027-01-09T23:00:00+01:00",
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Nico Brix"
+        "DJ Lopez"
       ],
       "genres": [
         "techno",
@@ -711,7 +711,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "VRAXX"
+        "Wixapol"
       ],
       "genres": [
         "hardcore",
@@ -749,7 +749,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "GTT"
+        "CZEPUŁ"
       ],
       "genres": [
         "hard-techno"
@@ -856,6 +856,22 @@
       ]
     },
     {
+      "title": "HELLGATE XII: PRES. LENZ",
+      "date": "2027-01-23T23:00:00+01:00",
+      "city": "Katowice",
+      "venue": "CEL",
+      "artists": [],
+      "genres": [
+        "hardcore"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cel-10445",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "STAN CHRIST | NOCLIP x CIAŁO | 23.01",
       "date": "2027-01-23T23:00:00+01:00",
       "city": "Wrocław",
@@ -872,22 +888,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/stan-christ-cialo-9927",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "HELLGATE XII: PRES. LENZ",
-      "date": "2027-01-23T23:00:00+01:00",
-      "city": "Katowice",
-      "venue": "CEL",
-      "artists": [],
-      "genres": [
-        "hardcore"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/cel-10445",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -989,7 +989,7 @@
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "Tom45"
+        "4est"
       ],
       "genres": [
         "trance",
@@ -1176,7 +1176,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "El Ritmo Fatal"
+        "Gristhasia"
       ],
       "genres": [
         "hard-techno",
@@ -1212,36 +1212,36 @@
       ]
     },
     {
-      "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
-      "date": "2027-02-13T23:00:00+01:00",
-      "city": "Kraków",
-      "venue": "STK 47 - Warehouse",
-      "artists": [
-        "ALEXSARNA"
-      ],
-      "genres": [
-        "techno"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "PEGASSI | 13.02",
       "date": "2027-02-13T23:00:00+01:00",
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "PEGASSI"
+        "Aen"
       ],
       "genres": [
         "rave"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
+      "date": "2027-02-13T23:00:00+01:00",
+      "city": "Kraków",
+      "venue": "STK 47 - Warehouse",
+      "artists": [
+        "4.A.K.7"
+      ],
+      "genres": [
+        "techno"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1423,7 +1423,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "neevald"
+        "Turbo"
       ],
       "genres": [
         "trance",
@@ -1442,7 +1442,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "Alex Matoga"
+        "SYNTHIA"
       ],
       "genres": [
         "schranz",
@@ -2083,7 +2083,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Tamiriss"
+        "Sadmansdiary"
       ],
       "genres": [
         "techno",
