@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:56:20+01:00",
+  "updated": "2026-12-25T14:48:48+01:00",
   "count": 165,
   "events": [
     {
@@ -26,7 +26,7 @@
       "city": "Białystok",
       "venue": "Balance Klub",
       "artists": [
-        "Coldravioli Cyryl Dtekk Eskigyal Gaba Daniluk Hes I can’t swim Mateusz Puzanowski Ola Teks Sashka"
+        "deckami kilka pokoleń Białostockiej sceny elektronicznej. Samo lokalne dobro!"
       ],
       "genres": [
         "electronic"
@@ -238,7 +238,7 @@
       "city": "Kraków",
       "venue": "Claudius Hair Treser",
       "artists": [
-        "OLLIN"
+        "SA:FIR"
       ],
       "genres": [
         "trance",
@@ -286,6 +286,25 @@
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Terminal Event Center - Hala Orion",
+      "artists": [
+        "Negitiv"
+      ],
+      "genres": [
+        "industrial",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -337,25 +356,6 @@
       ]
     },
     {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "NICOLAS JULIAN"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – 31.12.2026 | NICOLAS JULIAN, CHARLIE SPARKS, NEGITIV & MORE",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Wrocław",
@@ -393,6 +393,24 @@
       ]
     },
     {
+      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Christian Löffler Live NYE | Poznań | B17",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Poznań",
@@ -422,24 +440,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Bartes"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -552,7 +552,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "KSENIA"
+        "EDEN GARDEN"
       ],
       "genres": [
         "techno",
@@ -571,7 +571,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "h8me"
+        "WNUK"
       ],
       "genres": [
         "electronic"
@@ -623,7 +623,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "neevald"
+        "Bartes"
       ],
       "genres": [
         "house"
@@ -641,7 +641,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Nico Brix"
+        "DJ Tag"
       ],
       "genres": [
         "techno",
@@ -730,7 +730,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "CZEPUŁ"
+        "IBEE"
       ],
       "genres": [
         "hard-techno"
@@ -970,7 +970,7 @@
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "4est"
+        "Moysiej"
       ],
       "genres": [
         "trance",
@@ -1157,7 +1157,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Gristhasia"
+        "BPD LALUNIE"
       ],
       "genres": [
         "hard-techno",
@@ -1198,7 +1198,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "Aen"
+        "PEGASSI"
       ],
       "genres": [
         "rave"
@@ -1404,7 +1404,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Turbo"
+        "Bartes"
       ],
       "genres": [
         "trance",
@@ -1423,7 +1423,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "SYNTHIA"
+        "Alex Matoga"
       ],
       "genres": [
         "schranz",
@@ -2064,7 +2064,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Sadmansdiary"
+        "KRISPY"
       ],
       "genres": [
         "techno",
