@@ -1,98 +1,7 @@
 {
-  "updated": "2026-12-26T14:05:08+01:00",
-  "count": 159,
+  "updated": "2026-12-26T22:51:17+01:00",
+  "count": 154,
   "events": [
-    {
-      "title": "WRK | HI RAVE | SANTA EDITION",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Skarżysko-Kamienna",
-      "venue": "Klub Semafor",
-      "artists": [
-        "WRK"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wrk-klub-semafor-10541",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Koncert Huncho 730 + AfterParty - 26 Grudnia - Drugi Dzień Świąt",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Kielce",
-      "venue": "UltraViolet Exclusive Club",
-      "artists": [
-        "730 Huncho"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/730-huncho-ultraviolet-exclusive-club-10322",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "KALWI & REMI",
-      "date": "2026-12-26T21:00:00+01:00",
-      "city": "Przytkowice",
-      "venue": "Energy 2000 Przytkowice",
-      "artists": [
-        "Kalwi & Remi"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 59.0,
-      "url": "https://goingapp.pl/wydarzenie/kalwi-remi-2/przytkowice-grudzien-2026",
-      "source": "going",
-      "sources": [
-        "ebilet",
-        "going"
-      ]
-    },
-    {
-      "title": "SQ “O CHOINKA!” | 26.12 | Klub 58",
-      "date": "2026-12-26T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Klub 58",
-      "artists": [
-        "Michał Łęcki"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/sq-ochoinka-klub58-10380",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "BEFORE'27",
-      "date": "2026-12-26T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Kulterman"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/kulterman-slodownia-club-10687",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
     {
       "title": "Face2Face: DomTechnika EDITION",
       "date": "2026-12-26T23:00:00+01:00",
@@ -1101,7 +1010,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Innominepatrix"
+        "LAURA PALMER"
       ],
       "genres": [
         "hard-techno",
@@ -1142,7 +1051,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "ags"
+        "ALEXSARNA"
       ],
       "genres": [
         "techno"
@@ -1160,7 +1069,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "PEGASSI"
+        "EVIUS"
       ],
       "genres": [
         "rave"
@@ -1362,6 +1271,24 @@
       ]
     },
     {
+      "title": "NTO live",
+      "date": "2027-02-20T23:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "Smolna",
+      "artists": [
+        "NTO"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nto-smolna-10778",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "PARANØIA: LUCIID & SIASIOS | 20.02.2027 | CIAŁO",
       "date": "2027-02-20T23:00:00+01:00",
       "city": "Wrocław",
@@ -1379,24 +1306,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/luciid-siasios-20022027-10915",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "NTO live",
-      "date": "2027-02-20T23:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "Smolna",
-      "artists": [
-        "NTO"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nto-smolna-10778",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1455,23 +1364,6 @@
       ]
     },
     {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
-      "genres": [
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "MOMENTUUM PRES. DKFSK [BG]",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Kraków",
@@ -1484,6 +1376,23 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1971,7 +1880,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "CARLA ROCA"
+        "PO1NY"
       ],
       "genres": [
         "techno",
@@ -2209,7 +2118,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
