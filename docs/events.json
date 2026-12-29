@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:01:45+01:00",
+  "updated": "2026-12-30T00:39:59+01:00",
   "count": 162,
   "events": [
     {
@@ -108,25 +108,6 @@
       ]
     },
     {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "NICOLAS JULIAN"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Szczecin",
@@ -143,16 +124,19 @@
       ]
     },
     {
-      "title": "Bal Dzikich: Sylwester w H241 Studio",
+      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Wrocław",
-      "venue": "H241",
-      "artists": [],
+      "venue": "Terminal Event Center - Hala Orion",
+      "artists": [
+        "VRAXX"
+      ],
       "genres": [
-        "house"
+        "industrial",
+        "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h241-10546",
+      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -169,6 +153,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/sylwesterwluxie-10055",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Bal Dzikich: Sylwester w H241 Studio",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "H241",
+      "artists": [],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/h241-10546",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -206,6 +206,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/hype-park-sylwester-10498",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Sylwester na W/W Rooftop",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "WDECH WYDECH ROOFTOP",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -261,22 +277,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester na W/W Rooftop",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "WDECH WYDECH ROOFTOP",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -371,7 +371,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "KSENIA"
+        "A.FORT"
       ],
       "genres": [
         "techno",
@@ -390,7 +390,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "SYNTHIA"
+        "SCAM"
       ],
       "genres": [
         "electronic"
@@ -549,7 +549,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "RaveØn"
+        "ZENTRAL"
       ],
       "genres": [
         "hard-techno"
@@ -567,7 +567,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "DJ W"
+        "PEQENO"
       ],
       "genres": [
         "techno",
@@ -699,7 +699,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "𝗟𝗨𝗡𝗔 𝗖𝗜𝗧𝗬 𝗘𝗫𝗣𝗥𝗘𝗦𝗦"
+        "Chriss Jaxx"
       ],
       "genres": [
         "acid",
@@ -718,7 +718,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "LET.HER.COOK"
+        "REDNØ"
       ],
       "genres": [
         "techno"
@@ -808,7 +808,7 @@
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "Moysiej"
+        "4est"
       ],
       "genres": [
         "trance",
@@ -828,7 +828,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Bartes"
+        "FAFAQ"
       ],
       "genres": [
         "techno",
@@ -1067,7 +1067,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "honoto"
+        "Crejta"
       ],
       "genres": [
         "hard-techno",
@@ -1126,7 +1126,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "PEGASSI"
+        "EVIUS"
       ],
       "genres": [
         "rave"
@@ -1144,7 +1144,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "4.A.K.7"
+        "ags"
       ],
       "genres": [
         "techno"
@@ -1332,7 +1332,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Bartes"
+        "neevald"
       ],
       "genres": [
         "trance",
@@ -1351,7 +1351,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "michuwa"
+        "SYNTHIA"
       ],
       "genres": [
         "schranz",
@@ -1439,17 +1439,19 @@
       ]
     },
     {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "title": "ON THE BEACH with MIQRO",
       "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "PEQENO"
+      ],
       "genres": [
-        "techno",
+        "house",
         "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
+      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1474,19 +1476,17 @@
       ]
     },
     {
-      "title": "ON THE BEACH with MIQRO",
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
       "date": "2027-02-27T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "PEQENO"
-      ],
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
       "genres": [
-        "house",
+        "techno",
         "rave"
       ],
       "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -2008,7 +2008,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Deyvv"
+        "Szelest"
       ],
       "genres": [
         "techno",
@@ -2246,7 +2246,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "Dj Tag Tresor Berlin"
+        "D.a.v.e The Drummer"
       ],
       "genres": [
         "acid",
@@ -2332,7 +2332,7 @@
       "city": "Trójmiasto",
       "venue": "Klub B90",
       "artists": [
-        "Kosheen"
+        "Hatti Vatti"
       ],
       "genres": [
         "electronic"
