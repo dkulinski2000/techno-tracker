@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:39:59+01:00",
+  "updated": "2026-12-30T15:20:49+01:00",
   "count": 162,
   "events": [
     {
@@ -52,12 +52,30 @@
       ]
     },
     {
+      "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
+      "date": "2026-12-31T20:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "DoSopotu Cocktails&Food - Wrocław",
+      "artists": [
+        "DJ loco"
+      ],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "SANKTUARIUM | FABULA",
       "date": "2026-12-31T20:00:00+01:00",
       "city": "Kraków",
       "venue": "Claudius Hair Treser",
       "artists": [
-        "OLLIN"
+        "SA:FIR"
       ],
       "genres": [
         "trance",
@@ -66,24 +84,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "DoSopotu Cocktails&Food - Wrocław",
-      "artists": [
-        "DJ MATYS"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -124,25 +124,6 @@
       ]
     },
     {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "VRAXX"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Sylwester w Lux Club Suwałki / Największa impreza w Centrum!",
       "date": "2026-12-31T21:00:00+01:00",
       "city": "Suwałki",
@@ -169,6 +150,25 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/h241-10546",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
+      "date": "2026-12-31T21:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "Terminal Event Center - Hala Orion",
+      "artists": [
+        "NICOLAS JULIAN"
+      ],
+      "genres": [
+        "industrial",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -212,40 +212,6 @@
       ]
     },
     {
-      "title": "Sylwester na W/W Rooftop",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "WDECH WYDECH ROOFTOP",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "neevald"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Christian Löffler Live NYE | Poznań | B17",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Poznań",
@@ -265,6 +231,24 @@
       ]
     },
     {
+      "title": "SYLWESTER | NEW YEARS EVE 2026",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "pequeño"
+      ],
+      "genres": [
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "MM: NEW YEAR'S EVE",
       "date": "2026-12-31T22:00:00+01:00",
       "city": "Kraków",
@@ -277,6 +261,22 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "Sylwester na W/W Rooftop",
+      "date": "2026-12-31T22:00:00+01:00",
+      "city": "Wrocław",
+      "venue": "WDECH WYDECH ROOFTOP",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -371,7 +371,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "A.FORT"
+        "KSENIA"
       ],
       "genres": [
         "techno",
@@ -390,7 +390,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "SCAM"
+        "ALEXSARNA"
       ],
       "genres": [
         "electronic"
@@ -549,7 +549,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "ZENTRAL"
+        "RaveØn"
       ],
       "genres": [
         "hard-techno"
@@ -1067,7 +1067,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "Crejta"
+        "DJ Tego Typu"
       ],
       "genres": [
         "hard-techno",
@@ -1332,7 +1332,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "neevald"
+        "Turbo"
       ],
       "genres": [
         "trance",
@@ -1351,7 +1351,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "SYNTHIA"
+        "michuwa"
       ],
       "genres": [
         "schranz",
@@ -1444,7 +1444,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "PEQENO"
+        "Miqro"
       ],
       "genres": [
         "house",
@@ -1789,12 +1789,14 @@
       "venue": "Enea Arena",
       "artists": [],
       "genres": [
+        "electro",
         "electronic"
       ],
-      "price_min": 277.9,
-      "url": "https://www.ebilet.pl/muzyka/elektro-techno/bass-planet",
-      "source": "ebilet",
+      "price_min": 272.0,
+      "url": "https://biletomat.pl/wydarzenia/bass-planet-2027-23214?eventId=366941",
+      "source": "biletomat",
       "sources": [
+        "biletomat",
         "ebilet"
       ]
     },
@@ -2332,7 +2334,7 @@
       "city": "Trójmiasto",
       "venue": "Klub B90",
       "artists": [
-        "Hatti Vatti"
+        "Kosheen"
       ],
       "genres": [
         "electronic"
