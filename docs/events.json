@@ -1,335 +1,7 @@
 {
-  "updated": "2026-12-31T15:33:25+01:00",
-  "count": 161,
+  "updated": "2027-01-01T00:37:51+01:00",
+  "count": 131,
   "events": [
-    {
-      "title": "FESTIVALAND 2026",
-      "date": "2026-12-31T18:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "EXPO XXI",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 239.0,
-      "url": "https://www.ebilet.pl/muzyka/elektro-techno/festivaland-by-the-m",
-      "source": "ebilet",
-      "sources": [
-        "ebilet"
-      ]
-    },
-    {
-      "title": "Alicja w Krainie Czarów - A psychedelic & progressive teaparty",
-      "date": "2026-12-31T19:45:00+01:00",
-      "city": "Poznań",
-      "venue": "w sercu",
-      "artists": [],
-      "genres": [
-        "trance"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/w-sercu-10079",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER 2026/2027 W DOSOPOTU WROCŁAW!",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "DoSopotu Cocktails&Food - Wrocław",
-      "artists": [
-        "DJ loco"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/dj-matys-dj-loco-dosopotu-cocktailsandfood-wroclaw-10377",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SANKTUARIUM | FABULA",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Kraków",
-      "venue": "Claudius Hair Treser",
-      "artists": [
-        "OLLIN"
-      ],
-      "genres": [
-        "trance",
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/sanktuarium-fabula-10746",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER ELEKTRYKÓW: PLANETARIUM",
-      "date": "2026-12-31T20:00:00+01:00",
-      "city": "Trójmiasto",
-      "venue": "Ulica Elektryków",
-      "artists": [],
-      "genres": [
-        "drum-and-bass",
-        "techno",
-        "house"
-      ],
-      "price_min": 99.0,
-      "url": "https://goingapp.pl/wydarzenie/sylwester-elektrykow-planetarium/gdansk-grudzien-2026",
-      "source": "going",
-      "sources": [
-        "going"
-      ]
-    },
-    {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – NICOLAS JULIAN & more",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Terminal Event Center - Hala Orion",
-      "artists": [
-        "VRAXX"
-      ],
-      "genres": [
-        "industrial",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nicolas-julian-charlie-sparks-negitiv-vraxx-schellt-dr-obliterane-terminal-event-center-hala-orion-9704",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester w Lux Club Suwałki / Największa impreza w Centrum!",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Suwałki",
-      "venue": "Lux Night Club",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/sylwesterwluxie-10055",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Bal Dzikich: Sylwester w H241 Studio",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "H241",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/h241-10546",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester 26/27 With Deep In My Soul and Proggcast",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "After Ego",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/after-ego-10059",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SCHISSMA x CIAŁO: NYE SPECIAL (WROCŁAW) – 31.12.2026 | NICOLAS JULIAN, CHARLIE SPARKS, NEGITIV & MORE",
-      "date": "2026-12-31T21:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Hala ORION",
-      "artists": [
-        "Charlie Sparks",
-        "Nicolas Julian"
-      ],
-      "genres": [
-        "industrial",
-        "rave",
-        "techno"
-      ],
-      "price_min": 269.0,
-      "url": "https://goingapp.pl/wydarzenie/schissma-x-cialo-nye-special-wroclaw-31-12-2026-nicolas-julian-charlie-sparks-negitiv-more/wroclaw-grudzien-2026",
-      "source": "going",
-      "sources": [
-        "going"
-      ]
-    },
-    {
-      "title": "SYLWESTER 1999 / 2000 W HYPE PARK!",
-      "date": "2026-12-31T21:15:00+01:00",
-      "city": "Kraków",
-      "venue": "HYPE PARK",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/hype-park-sylwester-10498",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "SYLWESTER | NEW YEARS EVE 2026",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "pequeño"
-      ],
-      "genres": [
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bartes-neevald-sylwester-impreza-noworoczna-slodownia-club-10206",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Christian Löffler Live NYE | Poznań | B17",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Klub B17",
-      "artists": [
-        "Christian Löffler"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/christian-loffler-klub-b17-10014",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "MM: NEW YEAR'S EVE",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Kraków",
-      "venue": "MIĘDZYMIASTOWA",
-      "artists": [
-        "PAXTONE"
-      ],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/paxtone-miedzymiastowa-10315",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester na W/W Rooftop",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "WDECH WYDECH ROOFTOP",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/wdech-wydech-rooftop-10239",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Sylwester z KOROLOVA i S.V.E.T. | Warszawa",
-      "date": "2026-12-31T22:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "Butelkownia - Praskie Centrum Koneser",
-      "artists": [
-        "Korolova"
-      ],
-      "genres": [
-        "industrial",
-        "techno",
-        "house"
-      ],
-      "price_min": 250.0,
-      "url": "https://goingapp.pl/wydarzenie/31-12-2026-sylwester-z-korolova-i-s-v-e-t-w-warszawie/warszawa-grudzien-2026",
-      "source": "going",
-      "sources": [
-        "going"
-      ]
-    },
-    {
-      "title": "Ciało • Sylwester: Frederic.",
-      "date": "2026-12-31T23:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Ciało",
-      "artists": [
-        "Frederic."
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": 120.0,
-      "url": "https://goingapp.pl/wydarzenie/cialo-sylwester-frederic/wroclaw-grudzien-2026",
-      "source": "going",
-      "sources": [
-        "going"
-      ]
-    },
-    {
-      "title": "Twój tydzień w Alpach z Taksidi | Voucher",
-      "date": "2027-01-01T00:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "TAKSIDI",
-      "artists": [
-        "DJ NARO",
-        "DJ NOZ",
-        "Jonatan",
-        "JWP",
-        "Kaeyra",
-        "Last Robots",
-        "Miły ATZ",
-        "Sept",
-        "Sincz"
-      ],
-      "genres": [
-        "house",
-        "techno"
-      ],
-      "price_min": 500.0,
-      "url": "https://goingapp.pl/wydarzenie/taksidi-voucher/warszawa-styczen-2028",
-      "source": "going",
-      "sources": [
-        "going"
-      ]
-    },
     {
       "title": "NYE AFTERPARTY by SCHISSMA x CIAŁO",
       "date": "2027-01-01T07:00:00+01:00",
@@ -354,7 +26,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "A.FORT"
+        "KSENIA"
       ],
       "genres": [
         "techno",
@@ -373,7 +45,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "SCAM"
+        "WNUK"
       ],
       "genres": [
         "electronic"
@@ -443,7 +115,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "Nico Brix"
+        "DJ Lopez"
       ],
       "genres": [
         "techno",
@@ -478,7 +150,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "Schellt"
+        "MIKOUAJ REJW"
       ],
       "genres": [
         "hardcore",
@@ -527,12 +199,34 @@
       ]
     },
     {
+      "title": "TECHNO PARTY ale to 2000 💿",
+      "date": "2027-01-16T22:00:00+01:00",
+      "city": "Kraków",
+      "venue": "HYPE PARK",
+      "artists": [
+        "boombox hp"
+      ],
+      "genres": [
+        "hardcore",
+        "trance",
+        "bounce",
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/techno2000-hype-park-10674",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "HARDTECHNO REVOLUTION x HALA ODRA || LAST DANCE",
       "date": "2027-01-16T22:00:00+01:00",
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "HASZIM"
+        "ZENTRAL"
       ],
       "genres": [
         "hard-techno"
@@ -550,7 +244,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "DJ W"
+        "PEQENO"
       ],
       "genres": [
         "techno",
@@ -558,28 +252,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/to-my-beat-peqeno-dj-w-10852",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "TECHNO PARTY ale to 2000 💿",
-      "date": "2027-01-16T22:00:00+01:00",
-      "city": "Kraków",
-      "venue": "HYPE PARK",
-      "artists": [
-        "boombox hp"
-      ],
-      "genres": [
-        "hardcore",
-        "trance",
-        "bounce",
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/techno2000-hype-park-10674",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -607,7 +279,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "MIKOUAJ REJW"
+        "Kociaczek"
       ],
       "genres": [
         "hardcore",
@@ -658,6 +330,22 @@
       ]
     },
     {
+      "title": "HELLGATE XII: PRES. LENZ",
+      "date": "2027-01-23T23:00:00+01:00",
+      "city": "Katowice",
+      "venue": "CEL",
+      "artists": [],
+      "genres": [
+        "hardcore"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cel-10445",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "STAN CHRIST | NOCLIP x CIAŁO | 23.01",
       "date": "2027-01-23T23:00:00+01:00",
       "city": "Wrocław",
@@ -680,28 +368,12 @@
       ]
     },
     {
-      "title": "HELLGATE XII: PRES. LENZ",
-      "date": "2027-01-23T23:00:00+01:00",
-      "city": "Katowice",
-      "venue": "CEL",
-      "artists": [],
-      "genres": [
-        "hardcore"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/cel-10445",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "𝗟𝗨𝗡𝗔 𝗖𝗜𝗧𝗬 𝗘𝗫𝗣𝗥𝗘𝗦𝗦 X REDDO",
       "date": "2027-01-29T22:00:00+01:00",
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "Norman Weber"
+        "Marco Resmann"
       ],
       "genres": [
         "acid",
@@ -720,7 +392,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "LET.HER.COOK"
+        "AIZA"
       ],
       "genres": [
         "techno"
@@ -829,7 +501,7 @@
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "Moysiej"
+        "4est"
       ],
       "genres": [
         "trance",
@@ -923,7 +595,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Skorup"
+        "STENZEL"
       ],
       "genres": [
         "house"
@@ -957,7 +629,7 @@
       "city": "Warszawa",
       "venue": "Progresja",
       "artists": [
-        "MARC ACARDIPANE"
+        "TORRENTZ"
       ],
       "genres": [
         "industrial",
@@ -985,7 +657,7 @@
         "house",
         "techno"
       ],
-      "price_min": 159.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/ark-hot-since-82-warszawa/warszawa-luty-2027",
       "source": "going",
       "sources": [
@@ -1069,7 +741,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "d00b"
+        "DJ Tego Typu"
       ],
       "genres": [
         "hard-techno",
@@ -1123,36 +795,36 @@
       ]
     },
     {
-      "title": "PEGASSI | 13.02",
-      "date": "2027-02-13T23:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "OCZKI",
-      "artists": [
-        "EVIUS"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
       "date": "2027-02-13T23:00:00+01:00",
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "ags"
+        "h8me"
       ],
       "genres": [
         "techno"
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "PEGASSI | 13.02",
+      "date": "2027-02-13T23:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "OCZKI",
+      "artists": [
+        "Aen"
+      ],
+      "genres": [
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1222,22 +894,6 @@
       ],
       "price_min": 202.9,
       "url": "https://www.ebilet.pl/muzyka/elektro-techno/sympho-dance-orchestra",
-      "source": "ebilet",
-      "sources": [
-        "ebilet"
-      ]
-    },
-    {
-      "title": "Chase & Status",
-      "date": "2027-02-18T18:00:00+01:00",
-      "city": "Łódź",
-      "venue": "Atlas Arena",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 349.9,
-      "url": "https://www.ebilet.pl/muzyka/elektro-techno/chase-and-status",
       "source": "ebilet",
       "sources": [
         "ebilet"
@@ -1334,7 +990,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Turbo"
+        "Bartes"
       ],
       "genres": [
         "trance",
@@ -1353,7 +1009,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "Jake Fill"
+        "SYNTHIA"
       ],
       "genres": [
         "schranz",
@@ -1433,7 +1089,7 @@
       "genres": [
         "industrial"
       ],
-      "price_min": 129.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/turmion-kaetiloet/warszawa-luty-2027",
       "source": "going",
       "sources": [
@@ -1451,11 +1107,28 @@
       "genres": [
         "industrial"
       ],
-      "price_min": 129.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/turmion-kaetiloet/krakow-luty-2027",
       "source": "going",
       "sources": [
         "going"
+      ]
+    },
+    {
+      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Szczecin",
+      "venue": "Bez Ogródek",
+      "artists": [],
+      "genres": [
+        "techno",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
+      "source": "stage24",
+      "sources": [
+        "stage24"
       ]
     },
     {
@@ -1490,23 +1163,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Szczecin",
-      "venue": "Bez Ogródek",
-      "artists": [],
-      "genres": [
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/bez-ogrodek-10700",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1555,7 +1211,7 @@
       "genres": [
         "industrial"
       ],
-      "price_min": 99.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/buzz-kull-poznan/poznan-marzec-2027",
       "source": "going",
       "sources": [
@@ -1659,7 +1315,7 @@
       "genres": [
         "industrial"
       ],
-      "price_min": 189.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/current-93-gdansk/gdansk-marzec-2027",
       "source": "going",
       "sources": [
@@ -1835,22 +1491,6 @@
       ]
     },
     {
-      "title": "BONOBO. Distance In Static - Live",
-      "date": "2027-03-16T20:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Hala Stulecia",
-      "artists": [],
-      "genres": [
-        "house"
-      ],
-      "price_min": 217.0,
-      "url": "https://biletomat.pl/wydarzenia/bonobo-distance-in-static-live-33515?eventId=355182",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
       "title": "HEX GIRLFRIEND | Warszawa",
       "date": "2027-03-18T20:00:00+01:00",
       "city": "Warszawa",
@@ -1861,59 +1501,11 @@
       "genres": [
         "rave"
       ],
-      "price_min": 85.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/hex-girlfriend/warszawa-marzec-2027-2",
       "source": "going",
       "sources": [
         "going"
-      ]
-    },
-    {
-      "title": "Łąki Łan - Klub Tour 2027 | POZNAŃ",
-      "date": "2027-03-18T20:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Blue Note",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 127.0,
-      "url": "https://biletomat.pl/wydarzenia/laki-lan-klub-tour-2027-poznan-34823?eventId=366207",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
-      "title": "Pablopavo i Ludziki | Gdynia",
-      "date": "2027-03-19T20:00:00+01:00",
-      "city": "Trójmiasto",
-      "venue": "Podwórko Art",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 107.0,
-      "url": "https://biletomat.pl/wydarzenia/pablopavo-i-ludziki-gdynia-24878?eventId=364697",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
-      "title": "Łąki Łan - Klub Tour 2027 | ZABRZE",
-      "date": "2027-03-19T20:00:00+01:00",
-      "city": "Zabrze",
-      "venue": "Klub CK Wiatrak",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 117.0,
-      "url": "https://biletomat.pl/wydarzenia/laki-lan-klub-tour-2027-zabrze-34823?eventId=366219",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
       ]
     },
     {
@@ -1932,22 +1524,6 @@
       "source": "stage24",
       "sources": [
         "stage24"
-      ]
-    },
-    {
-      "title": "NOCNY SUPERSAM",
-      "date": "2027-03-20T18:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "Centrum Kultury Wilanów",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 32.0,
-      "url": "https://biletomat.pl/wydarzenia/nocny-supersam-34554?eventId=361855",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
       ]
     },
     {
@@ -1985,7 +1561,6 @@
       "url": "https://stage24.pl/wydarzenia/restricted-expo-xxi-10491",
       "source": "stage24",
       "sources": [
-        "biletomat",
         "ebilet",
         "stage24"
       ]
@@ -1996,7 +1571,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "Techno Żołnierz"
+        "CARLA ROCA"
       ],
       "genres": [
         "techno",
@@ -2027,22 +1602,6 @@
       "source": "going",
       "sources": [
         "going"
-      ]
-    },
-    {
-      "title": "BASSLAND 2027 | ANDY C | AUDIO | GDAŃSK",
-      "date": "2027-03-20T22:00:00+01:00",
-      "city": "Trójmiasto",
-      "venue": "B90",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 109.25,
-      "url": "https://biletomat.pl/wydarzenia/bassland-2027-andy-c-audio-gdansk-34510?eventId=361604",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
       ]
     },
     {
@@ -2090,7 +1649,7 @@
       "genres": [
         "techno"
       ],
-      "price_min": 99.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/tempers-warszawa-2/warszawa-marzec-2027",
       "source": "going",
       "sources": [
@@ -2114,22 +1673,6 @@
       ]
     },
     {
-      "title": "NIGHT CLUB | WARSZAWA",
-      "date": "2027-03-30T19:30:00+02:00",
-      "city": "Warszawa",
-      "venue": "Klub Mechanik",
-      "artists": [],
-      "genres": [
-        "acid"
-      ],
-      "price_min": 88.0,
-      "url": "https://biletomat.pl/wydarzenia/night-club-warszawa-34705?eventId=363856",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
       "title": "Euforia Dźwięku w Warszawie",
       "date": "2027-04-03T20:00:00+02:00",
       "city": "Warszawa",
@@ -2144,11 +1687,10 @@
         "house",
         "techno"
       ],
-      "price_min": 158.0,
+      "price_min": 159.0,
       "url": "https://goingapp.pl/wydarzenie/ed-t-euforia-dzwieku/warszawa-kwiecien-2027",
       "source": "going",
       "sources": [
-        "biletomat",
         "ebilet",
         "going"
       ]
@@ -2167,39 +1709,6 @@
       "source": "stage24",
       "sources": [
         "stage24"
-      ]
-    },
-    {
-      "title": "ELECTRO SYMPHONY: ORCHESTRA DANCE PARTY",
-      "date": "2027-04-09T20:00:00+02:00",
-      "city": "Warszawa",
-      "venue": "COS Torwar",
-      "artists": [],
-      "genres": [
-        "electro",
-        "rave"
-      ],
-      "price_min": 171.0,
-      "url": "https://biletomat.pl/wydarzenia/electro-symphony-orchestra-dance-party-33236?eventId=353461",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
-      "title": "Łąki Łan - Klub Tour 2027 I GOMUNICE",
-      "date": "2027-04-09T20:00:00+02:00",
-      "city": "Gomunice",
-      "venue": "Klub Muzyczny Bogart",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 106.0,
-      "url": "https://biletomat.pl/wydarzenia/laki-lan-klub-tour-2027-i-gomunice-34823?eventId=365897",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
       ]
     },
     {
@@ -2234,7 +1743,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
@@ -2249,38 +1758,6 @@
       ]
     },
     {
-      "title": "The Cinematic Orchestra I Poznań",
-      "date": "2027-04-13T20:00:00+02:00",
-      "city": "Poznań",
-      "venue": "CK Zamek",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 200.0,
-      "url": "https://biletomat.pl/wydarzenia/the-cinematic-orchestra-i-poznan-34446?eventId=361149",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
-      "title": "The Cinematic Orchestra I Gdańsk",
-      "date": "2027-04-14T20:00:00+02:00",
-      "city": "Trójmiasto",
-      "venue": "Stary Maneż",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 190.0,
-      "url": "https://biletomat.pl/wydarzenia/the-cinematic-orchestra-i-gdansk-34446?eventId=361153",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
       "title": "BLACK MARBLE | Warszawa",
       "date": "2027-04-15T20:00:00+02:00",
       "city": "Warszawa",
@@ -2291,7 +1768,7 @@
       "genres": [
         "electronic"
       ],
-      "price_min": 109.0,
+      "price_min": null,
       "url": "https://goingapp.pl/wydarzenie/black-marble-warszawa-2/warszawa-kwiecien-2027",
       "source": "going",
       "sources": [
