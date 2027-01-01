@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:58:41+01:00",
+  "updated": "2027-01-02T00:39:20+01:00",
   "count": 129,
   "events": [
     {
@@ -8,7 +8,7 @@
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "KSENIA"
+        "A.FORT"
       ],
       "genres": [
         "techno",
@@ -27,7 +27,7 @@
       "city": "Poznań",
       "venue": "SCHRON44",
       "artists": [
-        "WNUK"
+        "JÓZEF KEUNER"
       ],
       "genres": [
         "electronic"
@@ -97,7 +97,7 @@
       "city": "Wrocław",
       "venue": "TRANSFORMATOR",
       "artists": [
-        "DJ Lopez"
+        "Nico Brix"
       ],
       "genres": [
         "techno",
@@ -132,7 +132,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "Wixapol"
+        "BOBAIO"
       ],
       "genres": [
         "hardcore",
@@ -208,7 +208,7 @@
       "city": "Szczecin",
       "venue": "HALA ODRA",
       "artists": [
-        "ZENTRAL"
+        "RaveØn"
       ],
       "genres": [
         "hard-techno"
@@ -261,7 +261,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "Kociaczek"
+        "max respect"
       ],
       "genres": [
         "hardcore",
@@ -374,7 +374,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "LET.HER.COOK"
+        "REDNØ"
       ],
       "genres": [
         "techno"
@@ -459,12 +459,31 @@
       ]
     },
     {
+      "title": "NIGHTCALL with FAFAQ & BARTES",
+      "date": "2027-01-30T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Bartes"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nightcall-fafaq-bartes-10951",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "PROGRESSIVE NIGHT with ANGELO MIKE",
       "date": "2027-01-30T22:00:00+01:00",
       "city": "Koszalin",
       "venue": "Plastelina",
       "artists": [
-        "4est"
+        "Angelo Mike"
       ],
       "genres": [
         "trance",
@@ -491,25 +510,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/kalwi-and-remi-beyond-music-club-10797",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "NIGHTCALL with FAFAQ & BARTES",
-      "date": "2027-01-30T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "FAFAQ"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nightcall-fafaq-bartes-10951",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -577,7 +577,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Skorup"
+        "Kulterman"
       ],
       "genres": [
         "house"
@@ -723,7 +723,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "BPD LALUNIE"
+        "LAURA PALMER"
       ],
       "genres": [
         "hard-techno",
@@ -777,6 +777,24 @@
       ]
     },
     {
+      "title": "PEGASSI | 13.02",
+      "date": "2027-02-13T23:00:00+01:00",
+      "city": "Warszawa",
+      "venue": "OCZKI",
+      "artists": [
+        "EVIUS"
+      ],
+      "genres": [
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "PARANØIA | 13.02.2027 KRAKÓW, STK",
       "date": "2027-02-13T23:00:00+01:00",
       "city": "Kraków",
@@ -789,24 +807,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/h8me-synthia-ags-4ak7-alexsarna-stk-47-warehouse-10798",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "PEGASSI | 13.02",
-      "date": "2027-02-13T23:00:00+01:00",
-      "city": "Warszawa",
-      "venue": "OCZKI",
-      "artists": [
-        "PEGASSI"
-      ],
-      "genres": [
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/pegassi-aen-evius-oczki-10017",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -988,7 +988,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "Bartes"
+        "neevald"
       ],
       "genres": [
         "trance",
@@ -1113,25 +1113,6 @@
       ]
     },
     {
-      "title": "ON THE BEACH with MIQRO",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Miqro"
-      ],
-      "genres": [
-        "house",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Szczecin",
@@ -1161,6 +1142,25 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "ON THE BEACH with MIQRO",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Miqro"
+      ],
+      "genres": [
+        "house",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1569,7 +1569,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "PO1NY"
+        "KRISPY"
       ],
       "genres": [
         "techno",
@@ -1741,7 +1741,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "D.a.v.e The Drummer"
+        "Dj Tag Tresor Berlin"
       ],
       "genres": [
         "acid",
@@ -1779,7 +1779,7 @@
       "city": "Trójmiasto",
       "venue": "Klub B90",
       "artists": [
-        "Hatti Vatti"
+        "Kosheen"
       ],
       "genres": [
         "electronic"
