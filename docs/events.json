@@ -1,25 +1,7 @@
 {
-  "updated": "2027-01-01T00:37:51+01:00",
-  "count": 131,
+  "updated": "2027-01-01T15:58:41+01:00",
+  "count": 129,
   "events": [
-    {
-      "title": "NYE AFTERPARTY by SCHISSMA x CIAŁO",
-      "date": "2027-01-01T07:00:00+01:00",
-      "city": "Wrocław",
-      "venue": "Ciało",
-      "artists": [],
-      "genres": [
-        "bounce",
-        "techno",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nyeafterparty01012027cialo-10902",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
     {
       "title": "HUSH — House Music Experience",
       "date": "2027-01-08T22:00:00+01:00",
@@ -150,7 +132,7 @@
       "city": "Poznań",
       "venue": "KLUB TAMA",
       "artists": [
-        "MIKOUAJ REJW"
+        "Wixapol"
       ],
       "genres": [
         "hardcore",
@@ -330,22 +312,6 @@
       ]
     },
     {
-      "title": "HELLGATE XII: PRES. LENZ",
-      "date": "2027-01-23T23:00:00+01:00",
-      "city": "Katowice",
-      "venue": "CEL",
-      "artists": [],
-      "genres": [
-        "hardcore"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/cel-10445",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "STAN CHRIST | NOCLIP x CIAŁO | 23.01",
       "date": "2027-01-23T23:00:00+01:00",
       "city": "Wrocław",
@@ -368,12 +334,28 @@
       ]
     },
     {
+      "title": "HELLGATE XII: PRES. LENZ",
+      "date": "2027-01-23T23:00:00+01:00",
+      "city": "Katowice",
+      "venue": "CEL",
+      "artists": [],
+      "genres": [
+        "hardcore"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/cel-10445",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "𝗟𝗨𝗡𝗔 𝗖𝗜𝗧𝗬 𝗘𝗫𝗣𝗥𝗘𝗦𝗦 X REDDO",
       "date": "2027-01-29T22:00:00+01:00",
       "city": "Warszawa",
       "venue": "KLUB REDDO",
       "artists": [
-        "Marco Resmann"
+        "Chriss Jaxx"
       ],
       "genres": [
         "acid",
@@ -392,7 +374,7 @@
       "city": "Wrocław",
       "venue": "Klub Transformator",
       "artists": [
-        "AIZA"
+        "LET.HER.COOK"
       ],
       "genres": [
         "techno"
@@ -477,25 +459,6 @@
       ]
     },
     {
-      "title": "NIGHTCALL with FAFAQ & BARTES",
-      "date": "2027-01-30T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "Bartes"
-      ],
-      "genres": [
-        "techno",
-        "house"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/nightcall-fafaq-bartes-10951",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
       "title": "PROGRESSIVE NIGHT with ANGELO MIKE",
       "date": "2027-01-30T22:00:00+01:00",
       "city": "Koszalin",
@@ -528,6 +491,25 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/kalwi-and-remi-beyond-music-club-10797",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
+      "title": "NIGHTCALL with FAFAQ & BARTES",
+      "date": "2027-01-30T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "FAFAQ"
+      ],
+      "genres": [
+        "techno",
+        "house"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/nightcall-fafaq-bartes-10951",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -595,7 +577,7 @@
       "city": "Poznań",
       "venue": "Słodownia Club",
       "artists": [
-        "STENZEL"
+        "Skorup"
       ],
       "genres": [
         "house"
@@ -629,7 +611,7 @@
       "city": "Warszawa",
       "venue": "Progresja",
       "artists": [
-        "TORRENTZ"
+        "Wixapol"
       ],
       "genres": [
         "industrial",
@@ -741,7 +723,7 @@
       "city": "Wrocław",
       "venue": "Protokultura Wrocław",
       "artists": [
-        "DJ Tego Typu"
+        "BPD LALUNIE"
       ],
       "genres": [
         "hard-techno",
@@ -800,7 +782,7 @@
       "city": "Kraków",
       "venue": "STK 47 - Warehouse",
       "artists": [
-        "h8me"
+        "4.A.K.7"
       ],
       "genres": [
         "techno"
@@ -818,7 +800,7 @@
       "city": "Warszawa",
       "venue": "OCZKI",
       "artists": [
-        "Aen"
+        "PEGASSI"
       ],
       "genres": [
         "rave"
@@ -894,6 +876,22 @@
       ],
       "price_min": 202.9,
       "url": "https://www.ebilet.pl/muzyka/elektro-techno/sympho-dance-orchestra",
+      "source": "ebilet",
+      "sources": [
+        "ebilet"
+      ]
+    },
+    {
+      "title": "Chase & Status",
+      "date": "2027-02-18T18:00:00+01:00",
+      "city": "Łódź",
+      "venue": "Atlas Arena",
+      "artists": [],
+      "genres": [
+        "electronic"
+      ],
+      "price_min": 349.9,
+      "url": "https://www.ebilet.pl/muzyka/elektro-techno/chase-and-status",
       "source": "ebilet",
       "sources": [
         "ebilet"
@@ -1009,7 +1007,7 @@
       "city": "Wrocław",
       "venue": "Ciało (Dziedziniec)",
       "artists": [
-        "SYNTHIA"
+        "ALEXSARNA"
       ],
       "genres": [
         "schranz",
@@ -1115,6 +1113,25 @@
       ]
     },
     {
+      "title": "ON THE BEACH with MIQRO",
+      "date": "2027-02-27T22:00:00+01:00",
+      "city": "Poznań",
+      "venue": "Słodownia Club",
+      "artists": [
+        "Miqro"
+      ],
+      "genres": [
+        "house",
+        "rave"
+      ],
+      "price_min": null,
+      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
+      "source": "stage24",
+      "sources": [
+        "stage24"
+      ]
+    },
+    {
       "title": "Enter The Matrix Rave / Bez Ogródek 27.02.2027",
       "date": "2027-02-27T22:00:00+01:00",
       "city": "Szczecin",
@@ -1144,25 +1161,6 @@
       ],
       "price_min": null,
       "url": "https://stage24.pl/wydarzenia/dkfsk-noce-krk-10560",
-      "source": "stage24",
-      "sources": [
-        "stage24"
-      ]
-    },
-    {
-      "title": "ON THE BEACH with MIQRO",
-      "date": "2027-02-27T22:00:00+01:00",
-      "city": "Poznań",
-      "venue": "Słodownia Club",
-      "artists": [
-        "PEQENO"
-      ],
-      "genres": [
-        "house",
-        "rave"
-      ],
-      "price_min": null,
-      "url": "https://stage24.pl/wydarzenia/on-the-beach-with-miqro-10958",
       "source": "stage24",
       "sources": [
         "stage24"
@@ -1571,7 +1569,7 @@
       "city": "Starachowice",
       "venue": "Bankowa 7",
       "artists": [
-        "CARLA ROCA"
+        "PO1NY"
       ],
       "genres": [
         "techno",
@@ -1743,7 +1741,7 @@
       "city": "Katowice",
       "venue": "P23 Katowice",
       "artists": [
-        "Dj Tag Tresor Berlin"
+        "D.a.v.e The Drummer"
       ],
       "genres": [
         "acid",
@@ -1776,28 +1774,12 @@
       ]
     },
     {
-      "title": "The Cinematic Orchestra I Warszawa",
-      "date": "2027-04-15T20:00:00+02:00",
-      "city": "Warszawa",
-      "venue": "Klub Stodoła",
-      "artists": [],
-      "genres": [
-        "electronic"
-      ],
-      "price_min": 200.0,
-      "url": "https://biletomat.pl/wydarzenia/the-cinematic-orchestra-i-warszawa-34446?eventId=361154",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
-      ]
-    },
-    {
       "title": "KOSHEEN",
       "date": "2027-04-16T19:00:00+02:00",
       "city": "Trójmiasto",
       "venue": "Klub B90",
       "artists": [
-        "Kosheen"
+        "Hatti Vatti"
       ],
       "genres": [
         "electronic"
@@ -1841,22 +1823,6 @@
       "source": "stage24",
       "sources": [
         "stage24"
-      ]
-    },
-    {
-      "title": "DRUMCODE WROCŁAW",
-      "date": "2027-04-24T21:00:00+02:00",
-      "city": "Wrocław",
-      "venue": "Hala ORION",
-      "artists": [],
-      "genres": [
-        "techno"
-      ],
-      "price_min": 237.0,
-      "url": "https://biletomat.pl/wydarzenia/drumcode-wroclaw-34767?eventId=364071",
-      "source": "biletomat",
-      "sources": [
-        "biletomat"
       ]
     },
     {
